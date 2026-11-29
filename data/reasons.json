@@ -19,13 +19,13 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:54:13.575Z"
+    "updatedAt": "2026-11-29T11:21:58.947Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:54:19.004Z"
+    "updatedAt": "2026-11-29T11:22:04.272Z"
   },
   "SNDK": {
     "text": "Anticipation of upcoming AI‑focused product updates after flash‑drive tests and scheduled business briefing.",
@@ -40,97 +40,95 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:54:30.074Z"
+    "updatedAt": "2026-11-29T11:22:15.657Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:54:35.264Z"
+    "updatedAt": "2026-11-29T11:22:20.767Z"
   },
   "SPCX": {
-    "text": "Annual grant of shares to every U.S. child, funded by Musk and executives, boosting investor optimism.",
-    "source": "stock",
-    "articleIds": [
-      "b1c119ec-d88c-3a52-adba-eac84d992159"
-    ],
-    "updatedAt": "2026-11-29T02:54:40.917Z"
-  },
-  "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:54:46.381Z"
+    "updatedAt": "2026-11-29T11:22:26.008Z"
+  },
+  "MRVL": {
+    "text": "Penguin Solutions partnership targeting memory bottlenecks with CXL‑based expansion and photonic interconnects in data centers",
+    "source": "stock",
+    "articleIds": [
+      "2db84019-c4b8-35b5-b017-eba630918576"
+    ],
+    "updatedAt": "2026-11-29T11:22:32.074Z"
   },
   "ARM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:54:51.970Z"
+    "updatedAt": "2026-11-29T11:22:37.549Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:54:57.803Z"
+    "updatedAt": "2026-11-29T11:22:43.002Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:55:03.179Z"
+    "updatedAt": "2026-11-29T11:22:48.391Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:55:08.641Z"
+    "updatedAt": "2026-11-29T11:22:53.517Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:55:13.072Z"
+    "updatedAt": "2026-11-29T11:22:57.927Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:55:17.399Z"
+    "updatedAt": "2026-11-29T11:23:02.278Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:55:22.708Z"
+    "updatedAt": "2026-11-29T11:23:07.862Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:55:28.246Z"
+    "updatedAt": "2026-11-29T11:23:13.336Z"
   },
   "MSFT": {
-    "text": "Intel's expanded foundry partnership delivering custom Xeon chips for Azure AI workloads.",
-    "source": "stock",
-    "articleIds": [
-      "f3af6dbd-a241-3205-a119-64c1f432154e"
-    ],
-    "updatedAt": "2026-11-28T14:55:52.890Z"
-  },
-  "GOOGL": {
-    "text": "Interest in renting additional SPCX compute amid accelerating AI infrastructure expansion.",
-    "source": "stock",
-    "articleIds": [
-      "3a717da3-89ab-347c-a8ee-a066e3a48242"
-    ],
-    "updatedAt": "2026-11-28T14:55:58.519Z"
-  },
-  "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:55:44.961Z"
+    "updatedAt": "2026-11-29T11:23:18.726Z"
+  },
+  "GOOGL": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-11-29T11:23:23.962Z"
+  },
+  "AMZN": {
+    "text": "Anthropic’s 11% jump and $62 markup on Amazon’s stake boost confidence in its AI investments.",
+    "source": "stock",
+    "articleIds": [
+      "27242472-c29c-336a-8dbe-fef4b726a21c"
+    ],
+    "updatedAt": "2026-11-29T11:23:29.673Z"
   },
   "META": {
     "text": "Expanding Muse AI commerce via JD Sports partnership and Amazon store integration boosting revenue outlook.",
@@ -145,60 +143,60 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:55:55.669Z"
+    "updatedAt": "2026-11-29T11:23:40.059Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:00.058Z"
+    "updatedAt": "2026-11-29T11:23:44.437Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:04.375Z"
+    "updatedAt": "2026-11-29T11:23:48.811Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:08.743Z"
+    "updatedAt": "2026-11-29T11:23:53.181Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:13.256Z"
+    "updatedAt": "2026-11-29T11:23:57.600Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:17.787Z"
+    "updatedAt": "2026-11-29T11:24:02.040Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:22.198Z"
+    "updatedAt": "2026-11-29T11:24:06.409Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:26.515Z"
+    "updatedAt": "2026-11-29T11:24:10.836Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:31.408Z"
+    "updatedAt": "2026-11-29T11:24:15.991Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-29T02:56:36.619Z"
+    "updatedAt": "2026-11-29T11:24:21.433Z"
   }
 }
