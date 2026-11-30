@@ -1,64 +1,60 @@
 {
   "INTC": {
-    "text": "Billionaire tech investor’s sizable AI‑focused bet highlights confidence in Intel’s data‑center AI chip prospects.",
-    "source": "stock",
-    "articleIds": [
-      "df767df0-8288-30fc-94e6-333193ed9f0f"
-    ],
-    "updatedAt": "2026-11-30T01:45:07.555Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-11-30T10:54:30.999Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:45:12.762Z"
+    "updatedAt": "2026-11-30T10:54:36.293Z"
   },
   "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:45:18.336Z"
+    "updatedAt": "2026-11-30T10:54:41.646Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:45:23.665Z"
+    "updatedAt": "2026-11-30T10:54:47.125Z"
   },
   "SNDK": {
-    "text": "Eight‑for‑one split creates a lower price point, making the company appear more attractively valued to investors.",
-    "source": "stock",
-    "articleIds": [
-      "a3637685-130d-31ba-ac17-123009c4ea83"
-    ],
-    "updatedAt": "2026-11-30T01:45:29.407Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-11-30T10:54:52.813Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:45:34.698Z"
+    "updatedAt": "2026-11-30T10:54:58.178Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:45:40.209Z"
+    "updatedAt": "2026-11-30T10:55:03.639Z"
   },
   "SPCX": {
-    "text": "Anticipation of a near‑term SpaceX‑Tesla merger driving investor optimism amid consolidation rumors.",
+    "text": "Advancing merger talks with Tesla, fueling investor optimism.",
     "source": "stock",
     "articleIds": [
-      "5b917298-e5b5-3d87-b1fa-f7cad345af64",
-      "c060361b-f086-3f51-a008-f6bd44540d4b"
+      "bad2c62b-a388-3b46-970b-f954a8dd4800",
+      "53fdfd8a-18f8-32e2-a94e-d7ea0d28100f"
     ],
-    "updatedAt": "2026-11-30T01:45:45.962Z"
+    "updatedAt": "2026-11-30T10:55:09.853Z"
   },
   "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:45:51.408Z"
+    "updatedAt": "2026-11-30T10:55:15.084Z"
   },
   "ARM": {
     "text": "CEO Haas’s pledge through 2033 and outlook of $2 billion chip sales boosting investor confidence.",
@@ -73,130 +69,135 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:02.779Z"
+    "updatedAt": "2026-11-30T10:55:26.239Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:08.022Z"
+    "updatedAt": "2026-11-30T10:55:31.414Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:13.096Z"
+    "updatedAt": "2026-11-30T10:55:36.601Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:17.418Z"
+    "updatedAt": "2026-11-30T10:55:40.960Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:21.687Z"
+    "updatedAt": "2026-11-30T10:55:45.356Z"
   },
   "ACN": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:27.122Z"
+    "text": "AI-driven retail partnership with Auchan and Vusion showcasing new store operations, boosting investor optimism.",
+    "source": "stock",
+    "articleIds": [
+      "de393aad-7078-3ac9-a627-7cd118a0f67e"
+    ],
+    "updatedAt": "2026-11-30T10:55:51.103Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:32.469Z"
+    "updatedAt": "2026-11-30T10:55:56.632Z"
   },
   "MSFT": {
-    "text": "Point72’s sizable stake increase signals strong confidence in Microsoft’s AI growth prospects, bolstering investor optimism.",
-    "source": "stock",
-    "articleIds": [
-      "30cb26a0-898e-3e89-bc94-ec48532555e1"
-    ],
-    "updatedAt": "2026-11-29T19:50:38.168Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-11-30T10:56:01.878Z"
   },
   "GOOGL": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:43.092Z"
-  },
-  "AMZN": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:48.178Z"
-  },
-  "META": {
-    "text": "WhatsApp‑Verizon partnership expected to boost user engagement, potentially offsetting roaming revenue losses.",
+    "text": "Renting additional SpaceX computing capacity, likely boosting AI infrastructure and signaling aggressive cloud expansion.",
     "source": "stock",
     "articleIds": [
-      "d17d1fc3-8bee-31ad-bd42-2892a5682c6e"
+      "4a3e98bd-12f5-3b23-b78f-f2a0cca97d3b"
     ],
-    "updatedAt": "2026-11-29T19:50:55.506Z"
+    "updatedAt": "2026-11-30T10:56:07.175Z"
+  },
+  "AMZN": {
+    "text": "Expanding AI chip sales and launching new AWS AI productivity tools, significantly boosting investor optimism.",
+    "source": "stock",
+    "articleIds": [
+      "19f3c9a6-cb19-345c-89d7-cbdea8667a44",
+      "538a488c-0ea7-3a22-aded-d7c4582bde85"
+    ],
+    "updatedAt": "2026-11-30T10:56:13.112Z"
+  },
+  "META": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-11-30T10:56:18.505Z"
   },
   "HDFCBANK.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:46:58.382Z"
+    "updatedAt": "2026-11-30T10:56:22.913Z"
   },
   "ICICIBANK.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:02.715Z"
+    "updatedAt": "2026-11-30T10:56:27.304Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:07.056Z"
+    "updatedAt": "2026-11-30T10:56:31.665Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:11.338Z"
+    "updatedAt": "2026-11-30T10:56:36.029Z"
   },
   "TCS.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:15.667Z"
+    "updatedAt": "2026-11-30T10:56:40.412Z"
   },
   "INFY.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:19.950Z"
+    "updatedAt": "2026-11-30T10:56:44.819Z"
   },
   "RELIANCE.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:24.401Z"
+    "updatedAt": "2026-11-30T10:56:49.169Z"
   },
   "ASIANPAINT.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:28.800Z"
+    "updatedAt": "2026-11-30T10:56:53.499Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:33.638Z"
+    "updatedAt": "2026-11-30T10:56:58.273Z"
   },
   "INDEX_IN": {
-    "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-11-30T01:47:39.064Z"
+    "text": "Launch of guaranteed indexed pension offering stable income and inflation protection likely bolsters investor confidence.",
+    "source": "macro",
+    "articleIds": [
+      "e8f8763d-b624-3f3c-8372-86aa40ddbd84"
+    ],
+    "updatedAt": "2026-11-30T10:57:03.833Z"
   }
 }
