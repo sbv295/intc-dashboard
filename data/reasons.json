@@ -3,106 +3,104 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:41:59.298Z"
+    "updatedAt": "2026-12-05T17:40:10.869Z"
   },
   "AMD": {
+    "text": "amid reports OpenAI’s revenue plateau hurting demand for AMD’s AI‑focused chips",
+    "source": "stock",
+    "articleIds": [
+      "0d19ebed-3866-3a28-af2b-b0303ff180f3"
+    ],
+    "updatedAt": "2026-12-05T17:40:16.546Z"
+  },
+  "NVDA": {
+    "text": "Delay of its 10‑Q filing amid regulatory scrutiny, fueling investor uncertainty about AI earnings outlook",
+    "source": "stock",
+    "articleIds": [
+      "2a4af5f2-5e3e-3b8f-a403-909c0670157a"
+    ],
+    "updatedAt": "2026-12-05T17:40:23.030Z"
+  },
+  "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:42:04.717Z"
-  },
-  "NVDA": {
-    "text": "Governance probe into CEO Jensen Huang and export‑control scrutiny eroding investor confidence amid AI hype",
-    "source": "stock",
-    "articleIds": [
-      "3cbee5d6-f989-390a-8598-0ff18c473953"
-    ],
-    "updatedAt": "2026-12-05T08:42:10.959Z"
-  },
-  "TSM": {
-    "text": "Amid reports that the Trump administration inflated TSMC’s Arizona investment to $365 billion, contrary to the chipmaker’s denial.",
-    "source": "stock",
-    "articleIds": [
-      "583c4da5-7198-33e0-94fa-6d3dd26d6c82",
-      "7f79d4fc-c2b7-39fe-b717-8c8938044a09"
-    ],
-    "updatedAt": "2026-12-05T08:42:16.555Z"
+    "updatedAt": "2026-12-05T17:40:28.248Z"
   },
   "SNDK": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-05T08:42:22.211Z"
+    "text": "Kioxia’s U.S. listing filing raises expectations for SanDisk’s 49.9% stake value in the joint flash venture.",
+    "source": "stock",
+    "articleIds": [
+      "b52d36ff-a113-3a7f-866a-c93f58fcb1b0"
+    ],
+    "updatedAt": "2026-12-05T17:40:33.865Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:42:27.615Z"
+    "updatedAt": "2026-12-05T17:40:39.311Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:42:33.031Z"
+    "updatedAt": "2026-12-05T17:40:44.528Z"
   },
   "SPCX": {
-    "text": "ASML’s delayed machine hampers Terafab’s AI‑chip testing, likely slowing SpaceX’s semiconductor rollout.",
-    "source": "stock",
-    "articleIds": [
-      "75542d91-70b1-3e24-b6e8-8632b10a104b"
-    ],
-    "updatedAt": "2026-12-05T08:42:38.665Z"
-  },
-  "MRVL": {
-    "text": "drag from an OpenAI report weighing on AI chip designers despite strong data‑center revenue guidance",
-    "source": "stock",
-    "articleIds": [
-      "89e154dc-869a-3b3c-a150-2e5e5618095d"
-    ],
-    "updatedAt": "2026-12-05T00:30:15.122Z"
-  },
-  "ARM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:42:50.395Z"
+    "updatedAt": "2026-12-05T17:40:49.536Z"
+  },
+  "MRVL": {
+    "text": "Unfavorable Lumentum merger terms, with holders surrendering a third and projected $1 synergies, spurring investor concern.",
+    "source": "stock",
+    "articleIds": [
+      "c7124839-8697-321e-941d-7f02716c2497"
+    ],
+    "updatedAt": "2026-12-05T17:40:55.086Z"
+  },
+  "ARM": {
+    "text": "amid reports OpenAI’s revenue stalled near $50 billion, raising concerns over SoftBank‑linked exposure for Arm its",
+    "source": "stock",
+    "articleIds": [
+      "258b90a0-e235-3b53-aaa9-a9ca212d4cb5",
+      "935ed86c-0099-3c5f-b96c-1606ccb43409",
+      "34be62ec-acec-34f8-94d8-41104da846a3",
+      "91b49122-d2f7-3738-ba47-0e1914540897"
+    ],
+    "updatedAt": "2026-12-05T17:41:01.534Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:42:55.672Z"
+    "updatedAt": "2026-12-05T17:41:06.751Z"
   },
   "SKHY": {
-    "text": "Withdrawal of the $45 billion New York NAND plant amid U.S. export approvals and China tech tensions.",
-    "source": "stock",
-    "articleIds": [
-      "6a42d95e-fa01-3c88-9670-40e5cc1e9af0",
-      "aa20cc5a-9f61-3277-beec-a03062e854db",
-      "65b37880-1a20-3079-ae4b-0adc1d478db4",
-      "2aa8475f-e79d-3f38-ade2-284588f957c5",
-      "c5fa7b30-ea3f-3ab0-87bf-d80fa7801578"
-    ],
-    "updatedAt": "2026-12-05T08:43:01.602Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-05T17:41:12.176Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:06.785Z"
+    "updatedAt": "2026-12-05T17:41:17.556Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:11.138Z"
+    "updatedAt": "2026-12-05T17:41:21.775Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:15.496Z"
+    "updatedAt": "2026-12-05T17:41:26.021Z"
   },
   "ACN": {
     "text": "Announced $480 million AI joint venture with Jio Platforms, boosting growth prospects in telecom, retail, energy.",
@@ -116,89 +114,89 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:26.890Z"
+    "updatedAt": "2026-12-05T17:41:36.956Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:32.202Z"
+    "updatedAt": "2026-12-05T17:41:42.005Z"
   },
   "GOOGL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:37.201Z"
+    "updatedAt": "2026-12-05T17:41:46.818Z"
   },
   "AMZN": {
-    "text": "ARK Invest's divestiture of Amazon positions raising concerns over fund's confidence in its growth prospects",
+    "text": "Customers reacting to stricter return policies, likely pressuring sales amid broader retailer push.",
     "source": "stock",
     "articleIds": [
-      "7f77cdd0-bd4f-3096-9d79-2a60af864d88"
+      "9b027d94-801e-3c27-bbd8-c468705108ca"
     ],
-    "updatedAt": "2026-12-05T08:43:43.155Z"
+    "updatedAt": "2026-12-05T17:41:52.173Z"
   },
   "META": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:48.427Z"
+    "updatedAt": "2026-12-05T17:41:57.376Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:52.863Z"
+    "updatedAt": "2026-12-05T17:42:01.619Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:43:57.210Z"
+    "updatedAt": "2026-12-05T17:42:05.821Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:44:01.579Z"
+    "updatedAt": "2026-12-05T17:42:10.127Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:44:05.962Z"
+    "updatedAt": "2026-12-05T17:42:14.388Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:44:10.324Z"
+    "updatedAt": "2026-12-05T17:42:18.614Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:44:14.681Z"
+    "updatedAt": "2026-12-05T17:42:22.864Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:44:19.076Z"
+    "updatedAt": "2026-12-05T17:42:27.111Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T08:44:23.448Z"
+    "updatedAt": "2026-12-05T17:42:31.335Z"
   },
   "INDEX": {
-    "text": "Weak jobs report—missing estimates and a surprising unemployment dip—sparking concerns over economic momentum in the.",
+    "text": "Midday profit‑taking amid weaker earnings outlook.",
     "source": "macro",
     "articleIds": [
-      "91ee1833-dbdf-36f5-9ef7-572c71b7a049"
+      "94bf8c97-98c0-3f23-8dbf-e65ae78a1a0d"
     ],
-    "updatedAt": "2026-12-05T00:31:57.314Z"
+    "updatedAt": "2026-12-05T17:42:36.677Z"
   },
   "INDEX_IN": {
     "text": "robust 7.9% GDP growth amid capital outflows from AI stocks and Bitcoin driving broader market optimism.",
