@@ -3,55 +3,54 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:40:10.869Z"
+    "updatedAt": "2026-12-05T23:42:55.593Z"
   },
   "AMD": {
-    "text": "amid reports OpenAI’s revenue plateau hurting demand for AMD’s AI‑focused chips",
-    "source": "stock",
-    "articleIds": [
-      "0d19ebed-3866-3a28-af2b-b0303ff180f3"
-    ],
-    "updatedAt": "2026-12-05T17:40:16.546Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-05T23:43:01.225Z"
   },
   "NVDA": {
-    "text": "Delay of its 10‑Q filing amid regulatory scrutiny, fueling investor uncertainty about AI earnings outlook",
+    "text": "delayed 10‑Q filing amid heightened scrutiny of China dealings, fueling investor concerns over regulatory risk.",
     "source": "stock",
     "articleIds": [
-      "2a4af5f2-5e3e-3b8f-a403-909c0670157a"
+      "2a4af5f2-5e3e-3b8f-a403-909c0670157a",
+      "7210dc97-1b64-30ec-87e4-624673972ad9"
     ],
-    "updatedAt": "2026-12-05T17:40:23.030Z"
+    "updatedAt": "2026-12-05T23:43:06.747Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:40:28.248Z"
+    "updatedAt": "2026-12-05T23:43:12.118Z"
   },
   "SNDK": {
-    "text": "Kioxia’s U.S. listing filing raises expectations for SanDisk’s 49.9% stake value in the joint flash venture.",
-    "source": "stock",
-    "articleIds": [
-      "b52d36ff-a113-3a7f-866a-c93f58fcb1b0"
-    ],
-    "updatedAt": "2026-12-05T17:40:33.865Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-05T23:43:17.184Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:40:39.311Z"
+    "updatedAt": "2026-12-05T23:43:22.602Z"
   },
   "AVGO": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-05T17:40:44.528Z"
+    "text": "amid reports OpenAI missed revenue targets, raising concerns over AI partnership earnings",
+    "source": "stock",
+    "articleIds": [
+      "403e7ce8-9ebb-33c2-b0df-7e89f2a16f5e"
+    ],
+    "updatedAt": "2026-12-05T23:43:28.480Z"
   },
   "SPCX": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:40:49.536Z"
+    "updatedAt": "2026-12-05T23:43:33.713Z"
   },
   "MRVL": {
     "text": "Unfavorable Lumentum merger terms, with holders surrendering a third and projected $1 synergies, spurring investor concern.",
@@ -62,45 +61,43 @@
     "updatedAt": "2026-12-05T17:40:55.086Z"
   },
   "ARM": {
-    "text": "amid reports OpenAI’s revenue stalled near $50 billion, raising concerns over SoftBank‑linked exposure for Arm its",
+    "text": "OpenAI's revenue miss stalls AI demand, prompting SoftBank scrutiny of Arm's related‑party exposure.",
     "source": "stock",
     "articleIds": [
-      "258b90a0-e235-3b53-aaa9-a9ca212d4cb5",
-      "935ed86c-0099-3c5f-b96c-1606ccb43409",
-      "34be62ec-acec-34f8-94d8-41104da846a3",
-      "91b49122-d2f7-3738-ba47-0e1914540897"
+      "60fc818b-33dc-3807-bd46-391245e22e4a",
+      "258b90a0-e235-3b53-aaa9-a9ca212d4cb5"
     ],
-    "updatedAt": "2026-12-05T17:41:01.534Z"
+    "updatedAt": "2026-12-05T23:43:45.345Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:06.751Z"
+    "updatedAt": "2026-12-05T23:43:50.572Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:12.176Z"
+    "updatedAt": "2026-12-05T23:43:56.514Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:17.556Z"
+    "updatedAt": "2026-12-05T23:44:01.758Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:21.775Z"
+    "updatedAt": "2026-12-05T23:44:05.964Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:26.021Z"
+    "updatedAt": "2026-12-05T23:44:10.204Z"
   },
   "ACN": {
     "text": "Announced $480 million AI joint venture with Jio Platforms, boosting growth prospects in telecom, retail, energy.",
@@ -114,19 +111,22 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:36.956Z"
+    "updatedAt": "2026-12-05T23:44:21.546Z"
   },
   "MSFT": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:42.005Z"
+    "text": "Embarrassing service outage and fresh doubts over OpenAI’s revenue miss likely spooked investors.",
+    "source": "stock",
+    "articleIds": [
+      "b55a2f9f-cf34-3558-9816-6f2c1f92ce6a",
+      "403e7ce8-9ebb-33c2-b0df-7e89f2a16f5e"
+    ],
+    "updatedAt": "2026-12-05T23:44:27.192Z"
   },
   "GOOGL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:46.818Z"
+    "updatedAt": "2026-12-05T23:44:32.048Z"
   },
   "AMZN": {
     "text": "Customers reacting to stricter return policies, likely pressuring sales amid broader retailer push.",
@@ -140,55 +140,55 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:41:57.376Z"
+    "updatedAt": "2026-12-05T23:44:42.864Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:42:01.619Z"
+    "updatedAt": "2026-12-05T23:44:47.113Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:42:05.821Z"
+    "updatedAt": "2026-12-05T23:44:51.336Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:42:10.127Z"
+    "updatedAt": "2026-12-05T23:44:55.591Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:42:14.388Z"
+    "updatedAt": "2026-12-05T23:44:59.816Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:42:18.614Z"
+    "updatedAt": "2026-12-05T23:45:04.107Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:42:22.864Z"
+    "updatedAt": "2026-12-05T23:45:08.344Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:42:27.111Z"
+    "updatedAt": "2026-12-05T23:45:12.615Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-05T17:42:31.335Z"
+    "updatedAt": "2026-12-05T23:45:16.844Z"
   },
   "INDEX": {
     "text": "Midday profit‑taking amid weaker earnings outlook.",
