@@ -3,191 +3,197 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:57:15.758Z"
+    "updatedAt": "2026-12-07T14:43:12.583Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:57:21.226Z"
+    "updatedAt": "2026-12-07T14:43:18.101Z"
   },
   "NVDA": {
-    "text": "Accounting scrutiny ahead of 23‑hour trading session fuels investor unease over potential earnings adjustments.",
-    "source": "stock",
-    "articleIds": [
-      "2a4af5f2-5e3e-3b8f-a403-909c0670157a"
-    ],
-    "updatedAt": "2026-12-06T22:34:54.217Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-07T14:43:23.572Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:57:32.487Z"
+    "updatedAt": "2026-12-07T14:43:30.237Z"
   },
   "SNDK": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:57:38.021Z"
+    "updatedAt": "2026-12-07T14:43:35.839Z"
   },
   "MU": {
-    "text": "Goldman’s warning of insufficient data‑center capacity by 2028, despite Micron already selling 75% of its 2027 inventory.",
+    "text": "Bernstein’s downgrade, citing weaker demand outlook, sparked investor sell‑off, pulling the price sharply lower.",
     "source": "stock",
     "articleIds": [
-      "7eb7e6a1-b3cf-3412-bfdf-e4a8fb8eff84"
+      "a5392e33-02dd-40c0-8a48-d5b4b4e86b12",
+      "701e3126-dfdf-3e89-a894-bd248fb9a13f"
     ],
-    "updatedAt": "2026-12-07T03:57:43.681Z"
+    "updatedAt": "2026-12-07T14:43:41.856Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:57:49.202Z"
+    "updatedAt": "2026-12-07T14:43:47.119Z"
   },
   "SPCX": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-07T03:57:55.219Z"
+    "text": "Merger talks with Tesla collapsed over valuation disagreements, sparking investor disappointment.",
+    "source": "stock",
+    "articleIds": [
+      "c9d8a2fe-0e60-3810-b70a-2ecc9e3d26b4",
+      "090cd144-8c47-3db5-9ba5-d9ee03843c8f"
+    ],
+    "updatedAt": "2026-12-07T14:43:53.465Z"
   },
   "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:00.676Z"
+    "updatedAt": "2026-12-07T14:43:59.125Z"
   },
   "ARM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:06.452Z"
+    "updatedAt": "2026-12-07T14:44:04.730Z"
   },
   "QCOM": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:11.844Z"
+    "text": "Analyst downgrade after Fubon lowers price target to $185, reflecting weaker growth expectations for QCOM.",
+    "source": "stock",
+    "articleIds": [
+      "834eea5f-d5d9-3a41-9d99-cc4b557aac2b"
+    ],
+    "updatedAt": "2026-12-07T14:44:10.732Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:17.296Z"
+    "updatedAt": "2026-12-07T14:44:16.206Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:23.259Z"
+    "updatedAt": "2026-12-07T14:44:21.867Z"
   },
   "005930.KS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:27.630Z"
+    "updatedAt": "2026-12-07T14:44:26.273Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:32.004Z"
+    "updatedAt": "2026-12-07T14:44:30.677Z"
   },
   "ACN": {
-    "text": "Announced $480 million AI joint venture with Jio Platforms, boosting growth prospects in telecom, retail, energy.",
-    "source": "stock",
-    "articleIds": [
-      "f4e40843-38dc-3215-af15-a7706d29514f"
-    ],
-    "updatedAt": "2026-12-05T00:30:51.080Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-07T14:44:36.325Z"
   },
   "AAPL": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:43.315Z"
+    "updatedAt": "2026-12-07T14:44:41.502Z"
   },
   "MSFT": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:48.398Z"
+    "updatedAt": "2026-12-07T14:44:46.833Z"
   },
   "GOOGL": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-07T03:58:53.615Z"
+    "text": "Expansion of Wing‑DoorDash drone delivery to seven U.S. cities boosting growth prospects and market confidence.",
+    "source": "stock",
+    "articleIds": [
+      "242121d7-a83f-3e26-9f72-f19777b0f10a"
+    ],
+    "updatedAt": "2026-12-07T14:44:52.454Z"
   },
   "AMZN": {
-    "text": "Potential scrapping of NYC warehouse expansions amid Mayor Mamdani’s Delivery Protection Act legislation, creating uncertainty.",
+    "text": "Anticipation of Trainium AI chips entering markets and a $2 B satellite build‑out fueling growth prospects.",
     "source": "stock",
     "articleIds": [
-      "1a0fe992-4dcd-3cfb-bdff-06c1af61cefa"
+      "17542156-770e-3250-a50d-58f91a7879d5",
+      "d926b994-5aa1-3609-a0ad-8dd08cf926cd",
+      "c2ea9a15-f56b-3ef8-9aa3-c96b8994d081"
     ],
-    "updatedAt": "2026-12-07T03:58:59.776Z"
+    "updatedAt": "2026-12-07T14:44:58.640Z"
   },
   "META": {
-    "text": "EU charges over Digital Services Act violations for scam ads, raising potential 6% penalty concerns.",
+    "text": "Muse AI integration with trivago’s live hotel price comparison, expanding Meta’s personal‑assistant services.",
     "source": "stock",
     "articleIds": [
-      "5e48787e-2b28-37d8-a08d-88fdff06685b"
+      "edb724e5-d0fa-37a7-817e-3f6098999d22"
     ],
-    "updatedAt": "2026-12-06T22:36:28.474Z"
+    "updatedAt": "2026-12-07T14:45:04.773Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:09.598Z"
+    "updatedAt": "2026-12-07T14:45:09.200Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:13.968Z"
+    "updatedAt": "2026-12-07T14:45:13.771Z"
   },
   "DEEPAKFERT.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:18.321Z"
+    "updatedAt": "2026-12-07T14:45:18.165Z"
   },
   "AARTIIND.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:22.681Z"
+    "updatedAt": "2026-12-07T14:45:22.556Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:27.055Z"
+    "updatedAt": "2026-12-07T14:45:26.978Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:31.478Z"
+    "updatedAt": "2026-12-07T14:45:31.409Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:36.006Z"
+    "updatedAt": "2026-12-07T14:45:35.830Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:40.378Z"
+    "updatedAt": "2026-12-07T14:45:40.316Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad pullback across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-07T03:59:45.826Z"
+    "updatedAt": "2026-12-07T14:45:45.374Z"
   },
   "INDEX_IN": {
     "text": "robust 7.9% GDP growth amid capital outflows from AI stocks and Bitcoin driving broader market optimism.",
