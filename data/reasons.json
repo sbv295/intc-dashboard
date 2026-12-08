@@ -3,60 +3,60 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:56:15.039Z"
+    "updatedAt": "2026-12-08T15:08:52.917Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:56:20.821Z"
+    "updatedAt": "2026-12-08T15:08:58.392Z"
   },
   "NVDA": {
-    "text": "Directors seeking extension on delayed 10‑Q filing, raising concerns over compliance timing amid investor scrutiny",
-    "source": "stock",
-    "articleIds": [
-      "0576bfd3-3fb5-3ccc-a45d-75b45a560308"
-    ],
-    "updatedAt": "2026-12-08T03:56:27.172Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-08T15:09:03.665Z"
   },
   "TSM": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-08T03:56:32.588Z"
+    "text": "amid launch of InspireSemi’s Thunderbird chip at TSMC and Arizona fab groundbreaking, boosting pipeline confidence",
+    "source": "stock",
+    "articleIds": [
+      "7ae9e970-4150-312d-909c-638d1829a36a",
+      "eebb6fa7-e64b-36d0-8151-2ca6cc02bc9c"
+    ],
+    "updatedAt": "2026-12-08T15:09:09.697Z"
   },
   "SNDK": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-08T03:56:38.203Z"
+    "text": "A rival’s downgrade triggered investor concerns, prompting a sharp sell‑off in SanDisk’s valuation.",
+    "source": "stock",
+    "articleIds": [
+      "b232c744-8016-3e74-8151-98bb2f2d784d"
+    ],
+    "updatedAt": "2026-12-08T15:09:15.431Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:56:43.980Z"
+    "updatedAt": "2026-12-08T15:09:21.163Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:56:49.612Z"
+    "updatedAt": "2026-12-08T15:09:26.647Z"
   },
   "SPCX": {
-    "text": "Collapse of merger talks with Tesla, citing valuation disagreement, likely weighing on sentiment.",
-    "source": "stock",
-    "articleIds": [
-      "662110ec-7627-3ab1-ad58-9fd65cf1f1a8",
-      "bb45d1cb-cb06-3fa0-92a6-25a27ab9be5a"
-    ],
-    "updatedAt": "2026-12-08T03:56:55.643Z"
-  },
-  "MRVL": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:57:01.101Z"
+    "updatedAt": "2026-12-08T15:09:31.987Z"
+  },
+  "MRVL": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-08T15:09:37.296Z"
   },
   "ARM": {
     "text": "Short‑seller report questioning financial reporting and dependence on SoftBank‑linked transactions spooked investors.",
@@ -67,131 +67,133 @@
     "updatedAt": "2026-12-08T03:57:06.827Z"
   },
   "QCOM": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-08T03:57:12.216Z"
-  },
-  "SKHY": {
-    "text": "Scrapping the $45 billion New York NAND fab plan, raising doubts about growth and capital allocation.",
+    "text": "Partnering with Cerence to embed generative AI in production vehicles, boosting confidence in Qualcomm’s automotive AI growth.",
     "source": "stock",
     "articleIds": [
-      "f4187bb6-819e-3b63-886d-c939fe5e5c88"
+      "c42c567b-af2b-3afb-bf77-159a222e851c"
     ],
-    "updatedAt": "2026-12-08T03:57:18.124Z"
+    "updatedAt": "2026-12-08T15:09:49.016Z"
+  },
+  "SKHY": {
+    "text": "Analyst optimism that SK Hynix’s AI‑focused memory could capture GPU‑type workloads, amid expectations of earlier DRAM/NAND downturns.",
+    "source": "stock",
+    "articleIds": [
+      "57996acc-7569-3019-b81a-1e1273ae1ce0"
+    ],
+    "updatedAt": "2026-12-08T15:09:54.780Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:57:24.102Z"
+    "updatedAt": "2026-12-08T15:09:59.969Z"
   },
   "005930.KS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:57:28.491Z"
+    "updatedAt": "2026-12-08T15:10:04.289Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:57:32.855Z"
+    "updatedAt": "2026-12-08T15:10:08.539Z"
   },
   "ACN": {
-    "text": "Firing of Americas CEO John Walsh over undisclosed relationship, sparking leadership uncertainty.",
+    "text": "",
     "source": "stock",
     "articleIds": [
-      "39775b4a-2d6f-334b-8ce3-164e543e666f",
-      "56b05b27-fe1f-3762-8ff0-73cf1db904c7"
+      "35b79772-46cc-32bf-a6a3-bcf1a88ff209"
     ],
-    "updatedAt": "2026-12-08T03:57:38.872Z"
+    "updatedAt": "2026-12-08T15:10:14.946Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:57:44.482Z"
+    "updatedAt": "2026-12-08T15:10:20.288Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:57:50.008Z"
+    "updatedAt": "2026-12-08T15:10:25.756Z"
   },
   "GOOGL": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:57:55.002Z"
+    "updatedAt": "2026-12-08T15:10:29.915Z"
   },
   "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:00.326Z"
+    "updatedAt": "2026-12-08T15:10:35.234Z"
   },
   "META": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:05.768Z"
+    "updatedAt": "2026-12-08T15:10:40.741Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:10.128Z"
+    "updatedAt": "2026-12-08T15:10:44.975Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:14.517Z"
+    "updatedAt": "2026-12-08T15:10:49.221Z"
   },
   "DEEPAKFERT.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:18.862Z"
+    "updatedAt": "2026-12-08T15:10:53.475Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:23.274Z"
+    "updatedAt": "2026-12-08T15:10:57.934Z"
   },
   "TCS.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:27.707Z"
+    "updatedAt": "2026-12-08T15:11:02.180Z"
   },
   "INFY.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:32.112Z"
+    "updatedAt": "2026-12-08T15:11:06.442Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:36.472Z"
+    "updatedAt": "2026-12-08T15:11:10.797Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-08T03:58:40.842Z"
+    "updatedAt": "2026-12-08T15:11:15.033Z"
   },
   "INDEX": {
-    "text": "Midday profit‑taking pressure amid broader market weakness.",
+    "text": "Fed meeting kickoff boosting sentiment, while chip stocks rebound on easing supply concerns.",
     "source": "macro",
     "articleIds": [
-      "6a1ae263-14c1-375f-9d57-87ee6d2f2713"
+      "4a1379b3-e7f8-35d3-adc5-36b9612f58da",
+      "cce41c4a-73df-3f70-8d16-d0b821c99599"
     ],
-    "updatedAt": "2026-12-08T03:58:46.420Z"
+    "updatedAt": "2026-12-08T15:11:21.020Z"
   },
   "INDEX_IN": {
     "text": "robust 7.9% GDP growth amid capital outflows from AI stocks and Bitcoin driving broader market optimism.",
