@@ -1,204 +1,203 @@
 {
   "INTC": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-09T14:04:26.160Z"
-  },
-  "AMD": {
-    "text": "Leadership reshuffle amid AI‑chip race, with CTO title change and veteran exits, spooking investors.",
-    "source": "stock",
-    "articleIds": [
-      "375ef839-fa1d-3307-ab95-7946c0e5f3ee"
-    ],
-    "updatedAt": "2026-12-09T14:04:32.068Z"
-  },
-  "NVDA": {
-    "text": "amid CEO departure creating AI leadership void and scrutiny over Nvidia tech misuse",
-    "source": "stock",
-    "articleIds": [
-      "35108995-7dda-39e1-a99b-99e6f0f9a88d",
-      "d5c2866a-b4ec-3d49-a58b-1a7942d58566"
-    ],
-    "updatedAt": "2026-12-09T14:04:38.628Z"
-  },
-  "TSM": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-09T14:04:44.105Z"
-  },
-  "SNDK": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-09T14:04:50.231Z"
-  },
-  "MU": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-09T14:04:55.956Z"
-  },
-  "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:01.570Z"
+    "updatedAt": "2026-12-10T05:24:44.382Z"
+  },
+  "AMD": {
+    "text": "ARK Invest’s sizable purchase of AMD, shifting from Nvidia, fuels buying interest amid AI competition.",
+    "source": "stock",
+    "articleIds": [
+      "a8e9016a-8281-3528-ab9b-30d2d41182c4",
+      "fc013b0c-ad8b-3423-856b-12bf5808e17c"
+    ],
+    "updatedAt": "2026-12-10T05:24:50.555Z"
+  },
+  "NVDA": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-10T05:24:55.731Z"
+  },
+  "TSM": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-10T05:25:01.011Z"
+  },
+  "SNDK": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-10T05:25:06.194Z"
+  },
+  "MU": {
+    "text": "anticipation of a potential hundred‑billion‑dollar buyback following the lapse of a two‑year government ban",
+    "source": "stock",
+    "articleIds": [
+      "758ad66c-2bec-3114-a4e6-d91af824cb3c"
+    ],
+    "updatedAt": "2026-12-10T05:25:12.382Z"
+  },
+  "AVGO": {
+    "text": "Strong earnings beat and rising AI‑chip demand, highlighted by analyst praise for custom AI solutions",
+    "source": "stock",
+    "articleIds": [
+      "e3bf9051-d023-3bba-afdb-30686d3d1bc6",
+      "e3fd8bc8-e33d-354f-938b-0eb574867919",
+      "ca91c472-7c5e-30ed-ad18-3ba1c5df96fa"
+    ],
+    "updatedAt": "2026-12-10T05:25:18.067Z"
   },
   "SPCX": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:07.326Z"
+    "updatedAt": "2026-12-10T05:25:23.435Z"
   },
   "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:12.990Z"
+    "updatedAt": "2026-12-10T05:25:28.788Z"
   },
   "ARM": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:18.696Z"
+    "updatedAt": "2026-12-10T05:25:34.448Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:24.411Z"
+    "updatedAt": "2026-12-10T05:25:39.731Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:30.145Z"
+    "updatedAt": "2026-12-10T05:25:45.001Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:35.289Z"
+    "updatedAt": "2026-12-10T05:25:50.029Z"
   },
   "005930.KS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:39.740Z"
-  },
-  "000660.KS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-09T14:05:44.137Z"
-  },
-  "ACN": {
-    "text": "Stellantis One HR rollout with Workday likely boosting consulting revenue prospects",
-    "source": "stock",
-    "articleIds": [
-      "efc25b24-e430-3b00-82ed-63baa0c3d1f2"
-    ],
-    "updatedAt": "2026-12-09T14:05:50.480Z"
-  },
-  "AAPL": {
-    "text": "Opening a European developer centre in Berlin, expanding its global ecosystem and boosting developer engagement.",
-    "source": "stock",
-    "articleIds": [
-      "b4f30c0f-cdb1-3f3f-ad43-6240e60721e0"
-    ],
-    "updatedAt": "2026-12-09T14:05:56.461Z"
-  },
-  "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:01.929Z"
+    "updatedAt": "2026-12-10T05:25:54.287Z"
+  },
+  "000660.KS": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-10T05:25:58.509Z"
+  },
+  "ACN": {
+    "text": "Termination of Americas CEO John Walsh over undisclosed relationship prompting leadership shake‑up.",
+    "source": "stock",
+    "articleIds": [
+      "97198b9d-a57e-36fd-8eac-7cf6e745bd24"
+    ],
+    "updatedAt": "2026-12-10T05:26:04.116Z"
+  },
+  "AAPL": {
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-10T05:26:09.363Z"
+  },
+  "MSFT": {
+    "text": "a critical .NET Framework vulnerability prompting regulator alerts and active exploitation concerns",
+    "source": "stock",
+    "articleIds": [
+      "7a841ebe-0526-3311-941b-1275d709a5fe"
+    ],
+    "updatedAt": "2026-12-10T05:26:15.159Z"
   },
   "GOOGL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:07.862Z"
+    "updatedAt": "2026-12-10T05:26:20.438Z"
   },
   "AMZN": {
-    "text": "AI partnership with IBM to scale enterprise agents and expanded same‑day grocery delivery driving renewed growth optimism.",
-    "source": "stock",
-    "articleIds": [
-      "0459b64a-12e0-3eaa-9ca5-5812c1158927",
-      "2aaea3e1-6666-3ed0-b8a1-878d333ba2f2"
-    ],
-    "updatedAt": "2026-12-09T14:06:13.571Z"
-  },
-  "META": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:19.140Z"
+    "updatedAt": "2026-12-10T05:26:25.758Z"
+  },
+  "META": {
+    "text": "UK antitrust probe into alleged WhatsApp AI‑assistant restrictions, raising regulatory concerns over Muse rollout.",
+    "source": "stock",
+    "articleIds": [
+      "e6006e2c-257e-36da-ae73-244bbb340a86"
+    ],
+    "updatedAt": "2026-12-10T05:26:31.343Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:23.582Z"
+    "updatedAt": "2026-12-10T05:26:35.569Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:28.008Z"
+    "updatedAt": "2026-12-10T05:26:39.769Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:32.477Z"
+    "updatedAt": "2026-12-10T05:26:44.000Z"
   },
   "AARTIIND.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:37.028Z"
+    "updatedAt": "2026-12-10T05:26:48.281Z"
   },
   "TCS.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:41.428Z"
+    "updatedAt": "2026-12-10T05:26:52.591Z"
   },
   "INFY.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:45.817Z"
+    "updatedAt": "2026-12-10T05:26:56.795Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:50.216Z"
+    "updatedAt": "2026-12-10T05:27:01.031Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-09T14:06:54.677Z"
+    "updatedAt": "2026-12-10T05:27:05.244Z"
   },
   "INDEX": {
-    "text": "midday optimism on earnings reports and a more dovish Fed outlook spurring investor confidence",
-    "source": "macro",
-    "articleIds": [
-      "d632d611-fa10-341d-833d-3c3cac260c1e"
-    ],
-    "updatedAt": "2026-12-09T14:07:00.401Z"
+    "text": "No single dominant catalyst — a broad rally across the broad US market.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-10T05:27:10.559Z"
   },
   "INDEX_IN": {
-    "text": "robust 7.9% GDP growth amid capital outflows from AI stocks and Bitcoin driving broader market optimism.",
-    "source": "macro",
-    "articleIds": [
-      "3a55d37b-9c98-390f-a6a6-8a97a3dd58c5"
-    ],
-    "updatedAt": "2026-12-04T08:52:27.446Z"
+    "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-10T05:27:15.454Z"
   }
 }
