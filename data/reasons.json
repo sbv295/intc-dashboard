@@ -1,187 +1,202 @@
 {
   "INTC": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:47:31.765Z"
+    "text": "Citi’s target cut to $90, deeming the recent 63% plunge excessive amid 2028 outlook concerns.",
+    "source": "stock",
+    "articleIds": [
+      "f96e2b0c-256e-3e81-9c7a-af0ab192affd"
+    ],
+    "updatedAt": "2026-12-11T11:19:39.691Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:47:37.164Z"
+    "updatedAt": "2026-12-11T11:19:45.025Z"
   },
   "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:47:42.747Z"
+    "updatedAt": "2026-12-11T11:19:50.085Z"
   },
   "TSM": {
-    "text": "November revenue surge yet lagging October, with only 68% of guidance met, prompting weaker outlook.",
-    "source": "stock",
-    "articleIds": [
-      "63727fcc-d938-3482-be2c-b089428cc996"
-    ],
-    "updatedAt": "2026-12-10T21:47:48.472Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-11T11:19:55.403Z"
   },
   "SNDK": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:47:53.912Z"
+    "text": "CEO’s warning of slowed consumer demand and reversed growth outlook dampens investor confidence in market",
+    "source": "stock",
+    "articleIds": [
+      "63f4ffac-f9c3-3900-8616-7a89f8f5623c"
+    ],
+    "updatedAt": "2026-12-11T11:20:01.043Z"
   },
   "MU": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:47:59.451Z"
+    "text": "Analysts' downgrade and reduced capital allocation to memory amid shifting spending toward building projects initiatives",
+    "source": "stock",
+    "articleIds": [
+      "a9e78768-75c6-3f9b-853c-aca5dcb23000"
+    ],
+    "updatedAt": "2026-12-11T11:20:07.069Z"
   },
   "AVGO": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:04.750Z"
+    "text": "Revenue nearly doubled and guidance projects 100% growth, prompting optimism amid Nvidia’s filing.",
+    "source": "stock",
+    "articleIds": [
+      "9645ba37-373e-3e56-aace-1ed85d148d61",
+      "8c341c97-3045-3ed0-913d-cd7f5f0e906b"
+    ],
+    "updatedAt": "2026-12-11T11:20:12.815Z"
   },
   "SPCX": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:10.407Z"
+    "updatedAt": "2026-12-11T11:20:18.090Z"
   },
   "MRVL": {
-    "text": "Nvidia’s neocloud financing warning and a Fed rate hike sparked concerns that demand isn’t slowing.",
-    "source": "stock",
-    "articleIds": [
-      "d7f2967d-72c7-3a9f-b728-f52ea8ae4265"
-    ],
-    "updatedAt": "2026-12-10T21:48:16.429Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-11T11:20:23.268Z"
   },
   "ARM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:21.526Z"
+    "updatedAt": "2026-12-11T11:20:28.335Z"
   },
   "QCOM": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:26.864Z"
+    "text": "Memory demand expected to shrink as persistently high prices tighten the market.",
+    "source": "stock",
+    "articleIds": [
+      "1cc69acc-1d3d-3e69-b57d-48417aad72e9"
+    ],
+    "updatedAt": "2026-12-11T11:20:33.739Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:32.328Z"
+    "updatedAt": "2026-12-11T11:20:38.895Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:37.527Z"
+    "updatedAt": "2026-12-11T11:20:43.918Z"
   },
   "005930.KS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:41.841Z"
+    "updatedAt": "2026-12-11T11:20:48.182Z"
   },
   "000660.KS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:46.108Z"
+    "updatedAt": "2026-12-11T11:20:52.402Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:51.292Z"
+    "updatedAt": "2026-12-11T11:20:57.626Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:48:56.403Z"
+    "updatedAt": "2026-12-11T11:21:03.061Z"
   },
   "MSFT": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:01.584Z"
+    "text": "Active exploitation of a critical server vulnerability prompting urgent patch advisories, raising security concerns.",
+    "source": "stock",
+    "articleIds": [
+      "a83b53aa-1c5e-3c4c-a03f-18eb5e56ada4"
+    ],
+    "updatedAt": "2026-12-11T11:21:08.463Z"
   },
   "GOOGL": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:06.503Z"
+    "text": "Resignation of a 14‑year engineer protesting abandonment of AI weapons ban, raising safety concerns internally.",
+    "source": "stock",
+    "articleIds": [
+      "bdb651dc-4529-340f-937e-c5905b379f24"
+    ],
+    "updatedAt": "2026-12-11T11:21:14.052Z"
   },
   "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:11.960Z"
+    "updatedAt": "2026-12-11T11:21:19.187Z"
   },
   "META": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:17.106Z"
+    "text": "Restrictions on personal assistants’ WhatsApp access, raising privacy concerns and potential user‑engagement decline.",
+    "source": "stock",
+    "articleIds": [
+      "07c6be32-48d9-3207-9fd7-872111f4d90b"
+    ],
+    "updatedAt": "2026-12-11T11:21:24.805Z"
   },
   "HDFCBANK.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:21.405Z"
+    "updatedAt": "2026-12-11T11:21:29.056Z"
   },
   "ICICIBANK.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:25.677Z"
+    "updatedAt": "2026-12-11T11:21:33.315Z"
   },
   "DEEPAKFERT.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:30.033Z"
+    "updatedAt": "2026-12-11T11:21:37.552Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:34.366Z"
+    "updatedAt": "2026-12-11T11:21:41.854Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:38.661Z"
+    "updatedAt": "2026-12-11T11:21:46.116Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:42.927Z"
+    "updatedAt": "2026-12-11T11:21:50.544Z"
   },
   "RELIANCE.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:47.232Z"
+    "updatedAt": "2026-12-11T11:21:54.772Z"
   },
   "ASIANPAINT.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:51.715Z"
+    "updatedAt": "2026-12-11T11:21:58.994Z"
   },
   "INDEX": {
-    "text": "No single dominant catalyst — a broad pullback across the broad US market.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-10T21:49:57.218Z"
+    "text": "Higher Federal Reserve rates dampening sentiment amid ongoing AI investment enthusiasm, weighing on market breadth.",
+    "source": "macro",
+    "articleIds": [
+      "cd4b713f-9981-3ee2-97a8-cf180cfb8cc0"
+    ],
+    "updatedAt": "2026-12-11T11:22:04.818Z"
   },
   "INDEX_IN": {
     "text": "Profit‑taking after November’s rally spurred a sharp plunge in equity fund inflows, pressuring the market.",
