@@ -3,194 +3,192 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:57:56.005Z"
+    "updatedAt": "2026-12-14T00:36:41.057Z"
   },
   "AMD": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-13T08:58:01.416Z"
+    "text": "Amid reports AMD joined a lobbying coalition opposing Washington’s open‑weight AI restrictions.",
+    "source": "stock",
+    "articleIds": [
+      "78ebdbb7-d535-3831-9aa8-a9051b5ce8fd"
+    ],
+    "updatedAt": "2026-12-14T00:36:46.892Z"
   },
   "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:58:06.751Z"
+    "updatedAt": "2026-12-14T00:36:52.340Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:58:12.533Z"
+    "updatedAt": "2026-12-14T00:36:57.391Z"
   },
   "SNDK": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-13T08:58:18.123Z"
+    "text": "likely due to reduced NAND supply from Korean maker’s equipment cuts amid booming data‑center demand",
+    "source": "stock",
+    "articleIds": [
+      "5b574a24-b0ef-3657-a514-c99905664f09",
+      "28b2512a-0557-35ee-9420-ffe1753b44d5",
+      "bd6522a7-9001-31b8-b807-1ab3eb435c92"
+    ],
+    "updatedAt": "2026-12-14T00:37:03.511Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:58:23.544Z"
+    "updatedAt": "2026-12-14T00:37:08.648Z"
   },
   "AVGO": {
-    "text": "AI semiconductor revenue surged 245% in Q4, beating estimates and prompting a hefty AI‑revenue outlook upgrade.",
-    "source": "stock",
-    "articleIds": [
-      "b7967c1b-85a2-325d-91c8-d03f0a82030d",
-      "8fd2ee23-ee43-3789-a9b5-4d26580cf887",
-      "4d71c301-92eb-327e-94dd-30d523c25099"
-    ],
-    "updatedAt": "2026-12-13T08:58:29.170Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-14T00:37:14.111Z"
   },
   "SPCX": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:58:34.601Z"
+    "updatedAt": "2026-12-14T00:37:19.424Z"
   },
   "MRVL": {
-    "text": "Barclays reiterates Overweight rating with a $320 price target, suggesting 115% upside potential.",
+    "text": "record AI‑chip revenue beat and upgraded outlook, plus Barclays' 115% upside target, fueling optimism",
     "source": "stock",
     "articleIds": [
+      "78ea369b-57d7-3fd9-9141-61ed92fcc609",
       "1102f160-dd5a-3d3a-9faa-468ae75e9f06"
     ],
-    "updatedAt": "2026-12-13T08:58:40.316Z"
+    "updatedAt": "2026-12-14T00:37:25.216Z"
   },
   "ARM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:58:45.253Z"
+    "updatedAt": "2026-12-14T00:37:30.433Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:58:50.138Z"
+    "updatedAt": "2026-12-14T00:37:35.394Z"
   },
   "SKHY": {
-    "text": "Awarded Outstanding Asia Pacific Semiconductor Company and confirmed DRAM/HBM contracts through 2029, boosting confidence.",
-    "source": "stock",
-    "articleIds": [
-      "314bd03f-46dc-30ec-9c21-d5dcbc0802c5",
-      "ad2405d8-4dd2-31c1-9cef-746f580f7fb4"
-    ],
-    "updatedAt": "2026-12-13T08:58:55.926Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-14T00:37:40.821Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:00.802Z"
+    "updatedAt": "2026-12-14T00:37:45.994Z"
   },
   "005930.KS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:05.031Z"
+    "updatedAt": "2026-12-14T00:37:50.301Z"
   },
   "000660.KS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:09.303Z"
+    "updatedAt": "2026-12-14T00:37:54.518Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:14.635Z"
+    "updatedAt": "2026-12-14T00:37:59.945Z"
   },
   "AAPL": {
-    "text": "Buffett’s massive 75% stake reduction, prompting concerns over reduced institutional confidence and potential selling pressure.",
-    "source": "stock",
-    "articleIds": [
-      "a9566ac4-b811-3021-ad56-1c5bacd1334f"
-    ],
-    "updatedAt": "2026-12-13T08:59:19.887Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-14T00:38:05.497Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:25.080Z"
+    "updatedAt": "2026-12-14T00:38:10.860Z"
   },
   "GOOGL": {
-    "text": "Amid a proposed federal inquiry into its school‑AI practices following Senator Blumenthal’s challenge.",
-    "source": "stock",
-    "articleIds": [
-      "59666d39-9044-37d9-a622-2618d6af7f59"
-    ],
-    "updatedAt": "2026-12-13T08:59:30.531Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-14T00:38:16.011Z"
   },
   "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:35.562Z"
+    "updatedAt": "2026-12-14T00:38:21.244Z"
   },
   "META": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:40.663Z"
+    "text": "robust 26% Q3 revenue growth offsetting concerns over AI‑related margin compression",
+    "source": "stock",
+    "articleIds": [
+      "aa861cd6-3b08-32af-acc2-3739d3c1df33"
+    ],
+    "updatedAt": "2026-12-14T00:38:26.718Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:44.865Z"
+    "updatedAt": "2026-12-14T00:38:30.957Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:49.089Z"
+    "updatedAt": "2026-12-14T00:38:35.268Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:53.305Z"
+    "updatedAt": "2026-12-14T00:38:39.742Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T08:59:57.517Z"
+    "updatedAt": "2026-12-14T00:38:43.962Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T09:00:01.743Z"
+    "updatedAt": "2026-12-14T00:38:48.251Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T09:00:05.965Z"
+    "updatedAt": "2026-12-14T00:38:52.471Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T09:00:10.197Z"
+    "updatedAt": "2026-12-14T00:38:56.685Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T09:00:14.413Z"
+    "updatedAt": "2026-12-14T00:39:00.986Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-13T09:00:19.402Z"
+    "updatedAt": "2026-12-14T00:39:05.887Z"
   },
   "INDEX_IN": {
     "text": "Profit‑taking after November’s rally spurred a sharp plunge in equity fund inflows, dampening overall sentiment.",
