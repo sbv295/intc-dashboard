@@ -1,76 +1,73 @@
 {
   "INTC": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-17T04:16:06.027Z"
+    "text": "Partnership with Toray on advanced AI chip packaging and progress on Arizona Fab 62 driving optimism.",
+    "source": "stock",
+    "articleIds": [
+      "c1504bbd-3b98-3d68-bb35-4f9280342fbe",
+      "5bce429d-b623-3023-8d3b-603adef0e62b"
+    ],
+    "updatedAt": "2026-12-17T11:24:23.763Z"
   },
   "AMD": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-17T04:16:11.187Z"
+    "text": "Participation in $26 billion Anthropic private placement, tying AMD to expanding AI chip demand for growth.",
+    "source": "stock",
+    "articleIds": [
+      "7fc9313a-68c3-3f6e-b3d9-275769994ed2"
+    ],
+    "updatedAt": "2026-12-17T11:24:30.116Z"
   },
   "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:16:16.435Z"
+    "updatedAt": "2026-12-17T11:24:35.503Z"
   },
   "TSM": {
-    "text": "Ark Invest’s $11 million purchase, adding 33,515 shares, fuels optimism amid earnings‑growth expectations for the company.",
-    "source": "stock",
-    "articleIds": [
-      "32208552-d47c-31b8-8adb-e963d64823ff"
-    ],
-    "updatedAt": "2026-12-17T04:16:22.376Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-17T11:24:41.124Z"
   },
   "SNDK": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:16:27.770Z"
+    "updatedAt": "2026-12-17T11:24:46.843Z"
   },
   "MU": {
-    "text": "Strong earnings beat coupled with Apple selecting Micron for Virginia memory‑chip production boosting growth expectations.",
+    "text": "Likely boosted by an $8.5 billion Apple commitment announced just before earnings.",
     "source": "stock",
     "articleIds": [
-      "2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3",
-      "597694cb-f906-378e-9b31-412d42f23d37"
+      "44cff195-294e-325d-8455-94ad53fe9414"
     ],
-    "updatedAt": "2026-12-17T04:16:33.174Z"
+    "updatedAt": "2026-12-17T11:24:52.882Z"
   },
   "AVGO": {
-    "text": "amid launch of enhanced TrueSource security suite and rumored SpaceX AI chip collaboration, driving optimism",
-    "source": "stock",
-    "articleIds": [
-      "b8de3d92-17c1-30e1-83ef-bb1f5ef1ac51",
-      "6f334968-a032-3e86-8b0b-c4b322dc501b"
-    ],
-    "updatedAt": "2026-12-17T04:16:39.697Z"
-  },
-  "SPCX": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:16:45.053Z"
+    "updatedAt": "2026-12-17T11:24:58.152Z"
+  },
+  "SPCX": {
+    "text": "Lock‑up waiver for Class A shares amid Broadcom AI‑chip rumors, Musk’s denial fueling investor uncertainty today.",
+    "source": "stock",
+    "articleIds": [
+      "54b369f8-b2cb-3771-9fd3-0f7b690f6f7a",
+      "ca9d4b63-9513-387b-87b7-b91f21ac53a3"
+    ],
+    "updatedAt": "2026-12-17T11:25:04.272Z"
   },
   "MRVL": {
-    "text": "New Marvell CXL controller in Penguin’s memory card boosts AI data‑center capacity, sparking demand‑driven optimism.",
-    "source": "stock",
-    "articleIds": [
-      "450f4fbf-36fe-3301-8743-8867747e37f1"
-    ],
-    "updatedAt": "2026-12-17T04:16:50.683Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-17T11:25:09.607Z"
   },
   "ARM": {
-    "text": "Likely driven by record quarter revenue, strong licensing/royalty growth, and a fresh push into data‑center silicon sales.",
-    "source": "stock",
-    "articleIds": [
-      "d9ed6010-77d7-3361-b820-54b2050c83e9",
-      "735f6dfe-e838-3f59-9d81-1672f8811e07"
-    ],
-    "updatedAt": "2026-12-17T04:16:55.866Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-17T11:25:14.990Z"
   },
   "QCOM": {
     "text": "Acquisition of aiMotive bolsters Snapdragon Ride, expanding automotive AI capabilities and positioning Qualcomm for future mobility growth.",
@@ -84,122 +81,118 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:06.496Z"
+    "updatedAt": "2026-12-17T11:25:26.027Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:11.582Z"
+    "updatedAt": "2026-12-17T11:25:31.008Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:15.814Z"
+    "updatedAt": "2026-12-17T11:25:35.438Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:20.027Z"
+    "updatedAt": "2026-12-17T11:25:39.873Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:25.466Z"
+    "updatedAt": "2026-12-17T11:25:45.306Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:30.621Z"
+    "updatedAt": "2026-12-17T11:25:50.893Z"
   },
   "MSFT": {
-    "text": "Trump’s approval of the White House Super Intelligence Accord, signaling new AI commitments and regulatory support.",
+    "text": "Joining the White House Superintelligence Accord and securing Anthropic’s $26 billion private placement boost confidence.",
     "source": "stock",
     "articleIds": [
-      "47a6034f-1fff-36b6-a8e3-28fec3453314",
-      "25b6a061-bab6-3937-88af-2058b8d31cbc",
-      "2bbe3420-7101-3eb0-b506-e454ee907b56"
+      "3e4a546e-e20d-3d72-89fc-4b8c828c361d",
+      "7fc9313a-68c3-3f6e-b3d9-275769994ed2"
     ],
-    "updatedAt": "2026-12-17T04:17:35.754Z"
+    "updatedAt": "2026-12-17T11:25:56.319Z"
   },
   "GOOGL": {
-    "text": "Renewed and expanded San Francisco office lease through 2038, signaling continued investment and operational stability.",
-    "source": "stock",
-    "articleIds": [
-      "eb159bcf-ea30-30e5-bbe5-f26df320a65b",
-      "4055e26c-6023-3a3f-aa4c-d471519267cd"
-    ],
-    "updatedAt": "2026-12-17T04:17:41.191Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-17T11:26:01.456Z"
   },
   "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:46.474Z"
+    "updatedAt": "2026-12-17T11:26:06.779Z"
   },
   "META": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:51.790Z"
+    "updatedAt": "2026-12-17T11:26:11.901Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:17:56.061Z"
+    "updatedAt": "2026-12-17T11:26:16.268Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:18:00.289Z"
+    "updatedAt": "2026-12-17T11:26:20.677Z"
   },
   "DEEPAKFERT.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:18:04.520Z"
+    "updatedAt": "2026-12-17T11:26:25.231Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:18:08.814Z"
+    "updatedAt": "2026-12-17T11:26:29.636Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:18:13.027Z"
+    "updatedAt": "2026-12-17T11:26:34.219Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:18:17.248Z"
+    "updatedAt": "2026-12-17T11:26:38.688Z"
   },
   "RELIANCE.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:18:21.537Z"
+    "updatedAt": "2026-12-17T11:26:43.059Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:18:25.738Z"
+    "updatedAt": "2026-12-17T11:26:47.476Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-17T04:18:30.593Z"
+    "updatedAt": "2026-12-17T11:26:52.491Z"
   },
   "INDEX_IN": {
     "text": "Profit‑taking after November’s rally, spurred by record equity fund outflows to a 42‑month low recent.",
