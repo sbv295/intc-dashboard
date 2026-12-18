@@ -1,71 +1,70 @@
 {
   "INTC": {
-    "text": "Analysts cut price target amid weakening PC demand, prompting broader concerns about revenue outlook.",
+    "text": "Boosted by strong hedge‑fund enthusiasm, highlighted by TCI Fund’s $18.9 B profit spotlight this week among.",
     "source": "stock",
     "articleIds": [
-      "f7e9d5cb-c601-31de-9dea-557b86e5228e"
+      "6d96fae0-48ca-3ee7-97c6-84e9daafbd00"
     ],
-    "updatedAt": "2026-12-18T19:25:36.627Z"
+    "updatedAt": "2026-12-18T23:17:02.373Z"
   },
   "AMD": {
-    "text": "Wells Fargo’s $650 target, citing next‑gen AI accelerators and server processors, fuels investor optimism today.",
+    "text": "Named a 2027 “Top Pick” by Wells Fargo as semiconductor revenue is projected to surge 42% next year.",
     "source": "stock",
     "articleIds": [
-      "4f4b77bf-0c5a-322d-920d-e2bf834d69d3"
+      "81bcf0b2-bb6a-3c14-92ca-3dfad6a46983"
     ],
-    "updatedAt": "2026-12-18T19:25:42.333Z"
+    "updatedAt": "2026-12-18T23:17:07.997Z"
   },
   "NVDA": {
-    "text": "Dow’s 1,000‑point jump and CEO Jensen Huang’s reinstatement fueling AI optimism amid broader market rally",
+    "text": "Anthropic’s $17 billion chip‑borrowing talks boost demand expectations for Nvidia’s AI hardware.",
     "source": "stock",
     "articleIds": [
-      "fc712159-81cd-3641-a468-aec96a146532"
+      "43dd751b-8107-3d52-ac82-73d061ae5e7b"
     ],
-    "updatedAt": "2026-12-18T19:25:48.482Z"
+    "updatedAt": "2026-12-18T23:17:13.616Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:25:53.892Z"
+    "updatedAt": "2026-12-18T23:17:18.825Z"
   },
   "SNDK": {
-    "text": "Slipping NAND prices and Micron’s strong quarter warning dampen demand outlook, likely accelerating SanDisk’s downturn.",
+    "text": "Near‑term NAND price weakness testing SanDisk’s contract price floors, prompting analyst target cuts.",
     "source": "stock",
     "articleIds": [
-      "2b5fd818-e2e9-3e32-b02c-14d3bfcfae9e"
+      "7ff250b9-750a-3243-bfb0-8612a7054b8a"
     ],
-    "updatedAt": "2026-12-18T19:25:59.712Z"
+    "updatedAt": "2026-12-18T23:17:23.991Z"
   },
   "MU": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-18T19:26:05.093Z"
+    "text": "Earnings sell‑off amid weaker-than‑expected results and cautious outlook for future revenue growth.",
+    "source": "stock",
+    "articleIds": [
+      "aa9783d1-a73b-3307-ab3b-c49b7414abf0"
+    ],
+    "updatedAt": "2026-12-18T23:17:29.596Z"
   },
   "AVGO": {
-    "text": "CEO highlights custom AI chips winning at five major customers, boosting confidence in Broadcom’s AI strategy.",
+    "text": "Strong AI chip demand and a $125 billion revenue outlook, highlighted by Wells Fargo’s 2027 top‑pick endorsement.",
     "source": "stock",
     "articleIds": [
-      "f36cc027-8146-3cb7-b8ad-10d94fd7b05c"
+      "aa9783d1-a73b-3307-ab3b-c49b7414abf0",
+      "81bcf0b2-bb6a-3c14-92ca-3dfad6a46983"
     ],
-    "updatedAt": "2026-12-18T19:26:10.575Z"
+    "updatedAt": "2026-12-18T23:17:34.892Z"
   },
   "SPCX": {
-    "text": "Merger cancellation and delayed AI model rollout dampen confidence, prompting cautious investor sentiment.",
-    "source": "stock",
-    "articleIds": [
-      "cf286aed-14a7-35bf-aca5-3425a996bf10",
-      "f36b633b-8bf3-33bc-a87f-5eeeacf1ce79",
-      "787866f7-5533-38b4-a785-b50aead0d19d"
-    ],
-    "updatedAt": "2026-12-18T19:26:16.216Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-18T23:17:40.166Z"
   },
   "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:26:21.649Z"
+    "updatedAt": "2026-12-18T23:17:45.384Z"
   },
   "ARM": {
     "text": "Likely buoyed by announcing an open‑source AI hardware standard for robotics, easing deployment for manufacturers.",
@@ -79,140 +78,130 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:26:32.680Z"
+    "updatedAt": "2026-12-18T23:17:56.056Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:26:37.839Z"
+    "updatedAt": "2026-12-18T23:18:01.307Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:26:42.861Z"
+    "updatedAt": "2026-12-18T23:18:06.212Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:26:47.240Z"
+    "updatedAt": "2026-12-18T23:18:10.456Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:26:51.569Z"
+    "updatedAt": "2026-12-18T23:18:14.718Z"
   },
   "ACN": {
-    "text": "Jefferies upgrade citing rising AI and cybersecurity demand, bolstered by twin analyst upgrades this today",
+    "text": "Jefferies upgrades to “buy” amid anticipated surge in AI and cybersecurity demand driving recovery prospects.",
     "source": "stock",
     "articleIds": [
-      "8f2864d3-8407-3118-805e-3f94d8fda43c",
-      "6e7b669f-9690-3732-83b5-54b7c874ea29",
-      "10f1d004-7c03-3de6-9e74-5ab65298333c"
+      "8f2864d3-8407-3118-805e-3f94d8fda43c"
     ],
-    "updatedAt": "2026-12-18T19:26:57.287Z"
+    "updatedAt": "2026-12-18T23:18:20.170Z"
   },
   "AAPL": {
+    "text": "Likely buoyed by Micron’s memory chip supply agreement, potentially easing cost pressures and supporting margins.",
+    "source": "stock",
+    "articleIds": [
+      "7dcc668b-030a-36eb-b816-8f742612a5d4"
+    ],
+    "updatedAt": "2026-12-18T23:18:25.653Z"
+  },
+  "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:27:02.700Z"
-  },
-  "MSFT": {
-    "text": "Analyst endorsement as top 2027 large‑cap pick and accelerated AI‑security initiatives fueling optimism.",
-    "source": "stock",
-    "articleIds": [
-      "bf6ad6f8-4ede-370a-babd-a5eb69514279",
-      "3a2ee229-c268-38fb-ae7e-cec688b138bf"
-    ],
-    "updatedAt": "2026-12-18T19:27:08.733Z"
+    "updatedAt": "2026-12-18T23:18:30.645Z"
   },
   "GOOGL": {
-    "text": "Reddit data licensing deal nearing finalization and launch of lower-cost Gemini Helium AI model confidence.",
-    "source": "stock",
-    "articleIds": [
-      "57529fa2-69c3-3d0a-88fa-c89439ab8f63",
-      "60defcdb-b372-3057-9a55-7e1381161a6a"
-    ],
-    "updatedAt": "2026-12-18T19:27:14.509Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-18T23:18:34.949Z"
   },
   "AMZN": {
-    "text": "Expanding quick‑commerce drone delivery with Zipline, Amazon likely boosts last‑mile logistics, sparking optimism for rapid growth.",
-    "source": "stock",
-    "articleIds": [
-      "24bc9147-2819-372d-a570-af8f9583004b"
-    ],
-    "updatedAt": "2026-12-18T19:27:20.486Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-18T23:18:40.069Z"
   },
   "META": {
-    "text": "RBC’s best‑idea rating, citing rapid Muse adoption ahead of monetization and improved compute efficiency prospects.",
-    "source": "stock",
-    "articleIds": [
-      "a3b714bd-69b4-34eb-a905-709547e6c028"
-    ],
-    "updatedAt": "2026-12-18T19:27:26.243Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-18T23:18:44.935Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:27:30.599Z"
+    "updatedAt": "2026-12-18T23:18:49.174Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:27:34.934Z"
+    "updatedAt": "2026-12-18T23:18:53.447Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:27:39.280Z"
+    "updatedAt": "2026-12-18T23:18:57.686Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:27:43.597Z"
+    "updatedAt": "2026-12-18T23:19:02.066Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:27:48.184Z"
+    "updatedAt": "2026-12-18T23:19:06.325Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:27:52.456Z"
+    "updatedAt": "2026-12-18T23:19:10.547Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:27:56.823Z"
+    "updatedAt": "2026-12-18T23:19:14.813Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:28:01.126Z"
+    "updatedAt": "2026-12-18T23:19:19.061Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:28:06.057Z"
+    "updatedAt": "2026-12-18T23:19:23.973Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad rally across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-18T19:28:11.396Z"
+    "updatedAt": "2026-12-18T23:19:29.298Z"
   }
 }
