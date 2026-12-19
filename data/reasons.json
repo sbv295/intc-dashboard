@@ -3,37 +3,39 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:18:38.615Z"
+    "updatedAt": "2026-12-19T19:28:35.103Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:18:43.814Z"
+    "updatedAt": "2026-12-19T19:28:40.691Z"
   },
   "NVDA": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-19T15:18:49.056Z"
+    "text": "driven by a multiyear inference partnership with Cerebras and a positive Susquehanna rating",
+    "source": "stock",
+    "articleIds": [
+      "ed82038e-b215-356b-b91e-3eae26187a7e"
+    ],
+    "updatedAt": "2026-12-19T19:28:46.555Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:18:54.236Z"
+    "updatedAt": "2026-12-19T19:28:52.056Z"
   },
   "SNDK": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:18:59.609Z"
+    "updatedAt": "2026-12-19T19:28:57.210Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:19:04.776Z"
+    "updatedAt": "2026-12-19T19:29:02.898Z"
   },
   "AVGO": {
     "text": "after Bowie Capital Management added Broadcom to its $2.8 B portfolio in Q3.",
@@ -44,12 +46,10 @@
     "updatedAt": "2026-12-19T15:19:10.480Z"
   },
   "SPCX": {
-    "text": "A $2.05 billion fund added SpaceX in Q3, boosting demand amid recent institutional buying pressure.",
-    "source": "stock",
-    "articleIds": [
-      "d67b4cea-2b80-3cb2-82e9-f19ec5fa8d3f"
-    ],
-    "updatedAt": "2026-12-19T15:19:16.342Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-19T19:29:13.865Z"
   },
   "MRVL": {
     "text": "Issuing new shares to fund the Lumentum merger, raising dilution concerns amid legal fairness investigations.",
@@ -64,13 +64,13 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:19:27.439Z"
+    "updatedAt": "2026-12-19T19:29:25.136Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:19:32.642Z"
+    "updatedAt": "2026-12-19T19:29:30.210Z"
   },
   "SKHY": {
     "text": "China’s cloud giants demanding lower memory prices and reduced orders test SK Hynix’s long‑term contracts.",
@@ -84,114 +84,118 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:19:43.412Z"
+    "updatedAt": "2026-12-19T19:29:41.067Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:19:47.733Z"
+    "updatedAt": "2026-12-19T19:29:45.428Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:19:52.008Z"
+    "updatedAt": "2026-12-19T19:29:49.814Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:19:57.140Z"
+    "updatedAt": "2026-12-19T19:29:55.209Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:02.338Z"
+    "updatedAt": "2026-12-19T19:30:00.329Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:07.536Z"
+    "updatedAt": "2026-12-19T19:30:05.629Z"
   },
   "GOOGL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:12.523Z"
+    "updatedAt": "2026-12-19T19:30:10.553Z"
   },
   "AMZN": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:17.743Z"
+    "text": "Amazon's plans to invest in X‑Energy SMRs for Vistra project likely boosting energy strategy confidence.",
+    "source": "stock",
+    "articleIds": [
+      "fceaf3a1-81ef-398e-8177-96fb9977609e"
+    ],
+    "updatedAt": "2026-12-19T19:30:16.188Z"
   },
   "META": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:22.728Z"
+    "text": "Launch of AI video tool targeting advertisers, signaling potential revenue boost and heightened AI focus",
+    "source": "stock",
+    "articleIds": [
+      "b341ee31-1008-3eb8-bc13-9f992eb93bad"
+    ],
+    "updatedAt": "2026-12-19T19:30:21.864Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:27.004Z"
+    "updatedAt": "2026-12-19T19:30:26.212Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:31.315Z"
+    "updatedAt": "2026-12-19T19:30:30.563Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:35.674Z"
+    "updatedAt": "2026-12-19T19:30:34.951Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:40.028Z"
+    "updatedAt": "2026-12-19T19:30:39.377Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:44.431Z"
+    "updatedAt": "2026-12-19T19:30:43.776Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:48.741Z"
+    "updatedAt": "2026-12-19T19:30:48.270Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:53.075Z"
+    "updatedAt": "2026-12-19T19:30:52.605Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:20:57.374Z"
+    "updatedAt": "2026-12-19T19:30:56.996Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:21:02.371Z"
+    "updatedAt": "2026-12-19T19:31:01.999Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad rally across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-19T15:21:07.474Z"
+    "updatedAt": "2026-12-19T19:31:07.167Z"
   }
 }
