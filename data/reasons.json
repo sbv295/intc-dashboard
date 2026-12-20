@@ -11,27 +11,25 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:37:38.180Z"
+    "updatedAt": "2026-12-20T07:29:24.860Z"
   },
   "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:37:43.132Z"
+    "updatedAt": "2026-12-20T07:29:30.176Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:37:48.185Z"
+    "updatedAt": "2026-12-20T07:29:35.492Z"
   },
   "SNDK": {
-    "text": "Export controls, tighter data‑center regulations and soft consumer demand dampening near‑term NAND demand overall market.",
-    "source": "stock",
-    "articleIds": [
-      "15e8db54-1d3f-3657-91b3-e8622b125fff"
-    ],
-    "updatedAt": "2026-12-20T01:37:53.646Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-20T07:29:40.998Z"
   },
   "MU": {
     "text": "Capex trimmed to $24 B as Micron withholds supply, aiming to protect pricing amid strong demand.",
@@ -78,7 +76,7 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:38:25.676Z"
+    "updatedAt": "2026-12-20T07:30:14.238Z"
   },
   "SKHY": {
     "text": "Cloud giants reportedly demanding lower prices and reduced memory orders, testing SK Hynix’s long‑term contracts.",
@@ -92,45 +90,45 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:38:35.820Z"
+    "updatedAt": "2026-12-20T07:30:24.852Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:38:40.030Z"
+    "updatedAt": "2026-12-20T07:30:29.258Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:38:44.261Z"
+    "updatedAt": "2026-12-20T07:30:33.637Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:38:49.727Z"
+    "updatedAt": "2026-12-20T07:30:38.814Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:38:54.634Z"
+    "updatedAt": "2026-12-20T07:30:43.956Z"
   },
   "MSFT": {
-    "text": "awards from Microsoft boosting partner confidence, driving demand for cloud services.",
-    "source": "stock",
-    "articleIds": [
-      "7142037a-c686-3e66-9a58-6d21dec21f0d"
-    ],
-    "updatedAt": "2026-12-20T01:38:59.910Z"
-  },
-  "GOOGL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:04.953Z"
+    "updatedAt": "2026-12-20T07:30:49.460Z"
+  },
+  "GOOGL": {
+    "text": "Cautiously optimistic after restricting third‑party AI agents from Gmail, Drive, and other Workspace services.",
+    "source": "stock",
+    "articleIds": [
+      "a280e04c-8d5e-3e7f-91cf-2652330d9389"
+    ],
+    "updatedAt": "2026-12-20T07:30:54.747Z"
   },
   "AMZN": {
     "text": "Joined White House Super Intelligence Accord, likely boosting confidence in Amazon’s AI governance and future growth prospects.",
@@ -144,66 +142,66 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:15.362Z"
+    "updatedAt": "2026-12-20T07:31:05.178Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:19.605Z"
+    "updatedAt": "2026-12-20T07:31:09.604Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:23.900Z"
+    "updatedAt": "2026-12-20T07:31:13.944Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:28.127Z"
+    "updatedAt": "2026-12-20T07:31:18.323Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:32.368Z"
+    "updatedAt": "2026-12-20T07:31:22.699Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:36.587Z"
+    "updatedAt": "2026-12-20T07:31:27.214Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:40.821Z"
+    "updatedAt": "2026-12-20T07:31:31.579Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:45.030Z"
+    "updatedAt": "2026-12-20T07:31:35.939Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:49.272Z"
+    "updatedAt": "2026-12-20T07:31:40.301Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:53.983Z"
+    "updatedAt": "2026-12-20T07:31:45.382Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad rally across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-20T01:39:58.984Z"
+    "updatedAt": "2026-12-20T07:31:50.552Z"
   }
 }
