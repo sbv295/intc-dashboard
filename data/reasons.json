@@ -1,203 +1,198 @@
 {
   "INTC": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-22T08:20:35.837Z"
+    "text": "Congressional approval of sweeping China chip export restrictions dampening growth expectations amid rally for Intel",
+    "source": "stock",
+    "articleIds": [
+      "24afcc36-8530-380f-856a-74ea784b3ca1"
+    ],
+    "updatedAt": "2026-12-22T16:25:58.871Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:20:41.285Z"
+    "updatedAt": "2026-12-22T16:26:05.100Z"
   },
   "NVDA": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:20:46.438Z"
+    "updatedAt": "2026-12-22T16:26:10.214Z"
   },
   "TSM": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:20:51.683Z"
+    "updatedAt": "2026-12-22T16:26:15.559Z"
   },
   "SNDK": {
-    "text": "amid potential Chinese countermeasures to U.S. chip restrictions targeting GPU rentals, raising regulatory uncertainty.",
-    "source": "stock",
-    "articleIds": [
-      "73468939-e29c-374d-8aca-64f6158df37b"
-    ],
-    "updatedAt": "2026-12-22T08:20:56.994Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-22T16:26:21.200Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:02.100Z"
+    "updatedAt": "2026-12-22T16:26:26.482Z"
   },
   "AVGO": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:06.955Z"
+    "text": "Export curbs on advanced chips hampering Broadcom’s AI‑related sales prospects.",
+    "source": "stock",
+    "articleIds": [
+      "1672e02f-a6e3-3678-bf9d-d6d779a34d68"
+    ],
+    "updatedAt": "2026-12-22T16:26:32.213Z"
   },
   "SPCX": {
-    "text": "Dilution worries from the $2.8 B share distribution to 9.2 million U.S. children likely pressured the price.",
-    "source": "stock",
-    "articleIds": [
-      "c8d39181-a6f5-38d7-afb1-c2513bc9bf23"
-    ],
-    "updatedAt": "2026-12-22T08:21:12.469Z"
-  },
-  "MRVL": {
-    "text": "CFO’s $264,824 share sale raises dilution worries, potentially dampening investor confidence amid ongoing AI expansion plans.",
-    "source": "stock",
-    "articleIds": [
-      "6672671a-633c-305a-8b9e-fd0627c31c45"
-    ],
-    "updatedAt": "2026-12-22T01:10:23.822Z"
-  },
-  "ARM": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:22.900Z"
+    "updatedAt": "2026-12-22T16:26:37.635Z"
+  },
+  "MRVL": {
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-22T16:26:43.004Z"
+  },
+  "ARM": {
+    "text": "SoftBank’s $25 billion loan exposure to Arm, amid tighter lender demands, fuels investor concerns.",
+    "source": "stock",
+    "articleIds": [
+      "12007ac3-9309-39e1-9cda-80d124024de2"
+    ],
+    "updatedAt": "2026-12-22T16:26:48.681Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:28.002Z"
+    "updatedAt": "2026-12-22T16:26:53.794Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:33.161Z"
+    "updatedAt": "2026-12-22T16:26:58.872Z"
   },
   "MBLY": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:38.215Z"
+    "updatedAt": "2026-12-22T16:27:03.866Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:42.532Z"
+    "updatedAt": "2026-12-22T16:27:08.362Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:46.842Z"
+    "updatedAt": "2026-12-22T16:27:12.764Z"
   },
   "ACN": {
-    "text": "Americas leadership shakeup and Deutsche Bank’s reduced price target dampen investor confidence amid AI agenda.",
+    "text": "Analyst upgrade to a $265 price target, maintaining a buy rating, bolstering investor confidence.",
     "source": "stock",
     "articleIds": [
-      "6ae6fd5a-8feb-35ba-94e3-ba9f26fa30fa",
-      "b5898e05-d3bc-3366-a9b5-ade26575369f"
+      "4d381143-e96a-3392-b464-e4abc836556e"
     ],
-    "updatedAt": "2026-12-21T18:33:21.111Z"
+    "updatedAt": "2026-12-22T16:27:18.431Z"
   },
   "AAPL": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:21:57.747Z"
+    "updatedAt": "2026-12-22T16:27:23.494Z"
   },
   "MSFT": {
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-22T16:27:28.497Z"
+  },
+  "GOOGL": {
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-22T16:27:33.507Z"
+  },
+  "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:02.678Z"
-  },
-  "GOOGL": {
-    "text": "Praise for Gemini Helium AI model likely boosting investor confidence, driving recent gains among analysts.",
-    "source": "stock",
-    "articleIds": [
-      "7247f536-b131-3b81-bfee-5eb1840f976e"
-    ],
-    "updatedAt": "2026-12-22T01:11:16.427Z"
-  },
-  "AMZN": {
-    "text": "Nuclear project cleared by NRC, boosting investor confidence in Amazon’s diversified energy strategy, likely driving gains.",
-    "source": "stock",
-    "articleIds": [
-      "893745df-45d8-3c6f-bd1b-89b6524ac31d"
-    ],
-    "updatedAt": "2026-12-22T08:22:13.504Z"
+    "updatedAt": "2026-12-22T16:27:38.725Z"
   },
   "META": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:18.538Z"
+    "updatedAt": "2026-12-22T16:27:44.019Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:22.843Z"
+    "updatedAt": "2026-12-22T16:27:48.439Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:27.112Z"
+    "updatedAt": "2026-12-22T16:27:52.936Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:31.406Z"
+    "updatedAt": "2026-12-22T16:27:57.281Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:35.677Z"
+    "updatedAt": "2026-12-22T16:28:01.724Z"
   },
   "TCS.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:39.936Z"
+    "updatedAt": "2026-12-22T16:28:06.119Z"
   },
   "INFY.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:44.206Z"
+    "updatedAt": "2026-12-22T16:28:10.480Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:48.617Z"
+    "updatedAt": "2026-12-22T16:28:14.832Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:22:52.902Z"
+    "updatedAt": "2026-12-22T16:28:19.293Z"
   },
   "INDEX": {
-    "text": "concerns over fresh debt and dividend sustainability after Kimberly‑Clark’s addition to a tech‑heavy fund",
+    "text": "amid export curbs hitting chip stocks, prompting broader market weakness",
     "source": "macro",
     "articleIds": [
-      "f7c5a914-fce4-3b80-b69d-41462ac1cc56"
+      "223d304d-8b28-3d8d-800e-e81b7a3acbf7"
     ],
-    "updatedAt": "2026-12-22T08:22:58.504Z"
+    "updatedAt": "2026-12-22T16:28:24.660Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-22T08:23:03.399Z"
+    "updatedAt": "2026-12-22T16:28:29.605Z"
   }
 }
