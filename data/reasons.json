@@ -3,55 +3,65 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:17.607Z"
+    "updatedAt": "2026-12-23T16:12:58.986Z"
   },
   "AMD": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:22.721Z"
+    "updatedAt": "2026-12-23T16:13:04.259Z"
   },
   "NVDA": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:27.679Z"
+    "updatedAt": "2026-12-23T16:13:09.708Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:32.907Z"
+    "updatedAt": "2026-12-23T16:13:14.957Z"
   },
   "SNDK": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:37.903Z"
+    "text": "Congress‑advanced export restrictions on advanced AI chips to China, raising concerns over future NAND demand.",
+    "source": "stock",
+    "articleIds": [
+      "f0d5a4bd-79ff-3c6c-80da-bf73021d36c4",
+      "0ca7f43b-e49e-3d11-9ca5-9e3f3fc68283",
+      "3e6f6849-c8b3-3b9d-b0d6-4064a7515441"
+    ],
+    "updatedAt": "2026-12-23T16:13:20.458Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:42.867Z"
+    "updatedAt": "2026-12-23T16:13:25.584Z"
   },
   "AVGO": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:47.811Z"
+    "updatedAt": "2026-12-23T16:13:30.752Z"
   },
   "SPCX": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:52.947Z"
+    "text": "Recovery of Starship stages and IPO valuation report boosting optimism for launch cadence and growth",
+    "source": "stock",
+    "articleIds": [
+      "f29e1990-27f7-380d-89fd-97946d82ed28",
+      "f3ec5694-c8ac-35a3-ab30-351f0b203fe8",
+      "1aafd1d1-e004-3c46-bac1-ed3e3403a730"
+    ],
+    "updatedAt": "2026-12-23T16:13:36.381Z"
   },
   "MRVL": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-23T08:11:58.238Z"
+    "text": "likely slower Chinese approvals for indium phosphide substrates, dampening optimism over MRVL‑LITE deal prospects.",
+    "source": "stock",
+    "articleIds": [
+      "09d7436f-e242-3d8c-b341-5a27674aa81c"
+    ],
+    "updatedAt": "2026-12-23T16:13:41.891Z"
   },
   "ARM": {
     "text": "China revenue fell 15% after U.S. export vote, while other regions grew 39%, dampening earnings outlook.",
@@ -62,135 +72,133 @@
     "updatedAt": "2026-12-22T21:48:01.592Z"
   },
   "QCOM": {
-    "text": "New U.S. export limits on AI chips under the MATCH Act likely dampening investor sentiment.",
-    "source": "stock",
-    "articleIds": [
-      "87e76f45-44e7-3535-80d2-2ae52ff6c40e"
-    ],
-    "updatedAt": "2026-12-22T21:48:07.059Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-23T16:13:52.722Z"
   },
   "SKHY": {
-    "text": "Likely due to the House’s 331‑0 vote tightening U.S. export limits on AI chips and tools to China.",
+    "text": "Export control risk from U.S. tightening advanced chip export rules to China likely dampening investor confidence.",
     "source": "stock",
     "articleIds": [
-      "2e614b91-4037-3eda-b2ef-b462376e92b9"
+      "afc36308-b734-357e-a0f7-8238ce18664b"
     ],
-    "updatedAt": "2026-12-22T21:48:12.326Z"
+    "updatedAt": "2026-12-23T16:13:58.196Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:18.659Z"
+    "updatedAt": "2026-12-23T16:14:02.581Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:22.928Z"
+    "updatedAt": "2026-12-23T16:14:06.958Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:27.158Z"
+    "updatedAt": "2026-12-23T16:14:11.277Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:32.757Z"
+    "updatedAt": "2026-12-23T16:14:16.715Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:37.641Z"
+    "updatedAt": "2026-12-23T16:14:21.951Z"
   },
   "MSFT": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:42.878Z"
+    "updatedAt": "2026-12-23T16:14:27.192Z"
   },
   "GOOGL": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:47.681Z"
+    "text": "Facing a looming first loss since 2022, Alphabet's cloud growth stalls, prompting cautious investor sentiment.",
+    "source": "stock",
+    "articleIds": [
+      "27b7c243-90ab-3c78-8a85-117187bba9df"
+    ],
+    "updatedAt": "2026-12-23T16:14:32.578Z"
   },
   "AMZN": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:52.472Z"
-  },
-  "META": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-23T08:12:57.480Z"
-  },
-  "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:01.716Z"
+    "updatedAt": "2026-12-23T16:14:37.935Z"
+  },
+  "META": {
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-23T16:14:42.966Z"
+  },
+  "HDFCBANK.NS": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-23T16:14:47.313Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:05.945Z"
+    "updatedAt": "2026-12-23T16:14:51.622Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:10.163Z"
+    "updatedAt": "2026-12-23T16:14:55.947Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:14.391Z"
+    "updatedAt": "2026-12-23T16:15:00.305Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:18.604Z"
+    "updatedAt": "2026-12-23T16:15:04.626Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:22.833Z"
+    "updatedAt": "2026-12-23T16:15:09.016Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:27.099Z"
+    "updatedAt": "2026-12-23T16:15:13.365Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:31.317Z"
+    "updatedAt": "2026-12-23T16:15:17.770Z"
   },
   "INDEX": {
-    "text": "amid export curbs hitting chip stocks, prompting broader market weakness",
-    "source": "macro",
-    "articleIds": [
-      "223d304d-8b28-3d8d-800e-e81b7a3acbf7"
-    ],
-    "updatedAt": "2026-12-22T16:28:24.660Z"
+    "text": "No single dominant catalyst — a broad rally across the broad US market.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-23T16:15:23.033Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-23T08:13:40.908Z"
+    "updatedAt": "2026-12-23T16:15:27.401Z"
   }
 }
