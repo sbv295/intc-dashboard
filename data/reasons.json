@@ -1,69 +1,74 @@
 {
   "INTC": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-24T02:09:33.422Z"
+    "text": "Chinese tech giants’ commitment to purchase over 2 million new Intel chips, boosting demand expectations.",
+    "source": "stock",
+    "articleIds": [
+      "cca3a2fc-4659-34f4-bd03-ec70a8731622"
+    ],
+    "updatedAt": "2026-12-24T09:44:40.909Z"
   },
   "AMD": {
+    "text": "Gaining a new AI software edge through integration of OpenAI's GPT‑Ada, boosting growth prospects.",
+    "source": "stock",
+    "articleIds": [
+      "07ae2fdc-5601-3c8d-9a6d-97b17bd1b24a"
+    ],
+    "updatedAt": "2026-12-24T09:44:46.237Z"
+  },
+  "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:09:38.792Z"
-  },
-  "NVDA": {
-    "text": "Altimeter’s renewed buying, deeming Nvidia undervalued after steep sell‑off, fuels buying pressure amid market volatility",
-    "source": "stock",
-    "articleIds": [
-      "5e977133-edcc-3ab0-88fd-56495d6c55bf"
-    ],
-    "updatedAt": "2026-12-24T02:09:44.884Z"
+    "updatedAt": "2026-12-24T09:44:51.239Z"
   },
   "TSM": {
-    "text": "Raising TWD6.9 bn via green bonds to finance eco‑friendly building projects, boosting investor optimism.",
-    "source": "stock",
-    "articleIds": [
-      "33e7950b-4a1d-3d86-b51e-c7b0eeb3b434"
-    ],
-    "updatedAt": "2026-12-23T21:47:04.229Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-24T09:44:56.333Z"
   },
   "SNDK": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:09:55.834Z"
+    "updatedAt": "2026-12-24T09:45:01.377Z"
   },
   "MU": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-24T02:10:01.338Z"
-  },
-  "AVGO": {
-    "text": "Investor Michael Burry goes long, citing expected revenue hypergrowth as Nvidia's dominance wanes.",
+    "text": "Insider sale of $3.9 million by director MaryAnn Wright likely fuels investor unease amid broader market uncertainty.",
     "source": "stock",
     "articleIds": [
-      "966ba67b-f6cd-39d4-bc05-1523495b681b"
+      "01d5c5e1-2b62-35a9-816a-94f4ad54fea3",
+      "36e73d02-9c4d-3b36-a31e-80842a086be0"
     ],
-    "updatedAt": "2026-12-24T02:10:07.192Z"
+    "updatedAt": "2026-12-24T09:45:07.011Z"
   },
-  "SPCX": {
+  "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:10:12.406Z"
+    "updatedAt": "2026-12-24T09:45:12.025Z"
+  },
+  "SPCX": {
+    "text": "Starship Flight 16 success and new AI chip lease boost confidence in SpaceX's growth prospects.",
+    "source": "stock",
+    "articleIds": [
+      "de4836d5-e61a-37a5-8cd4-fe8d61bc2068",
+      "d8fbdbbe-2e40-3259-85b3-e7e9c1daa13a",
+      "e1d26ace-567a-3446-9242-9aac4fa7b2bf"
+    ],
+    "updatedAt": "2026-12-24T09:45:17.332Z"
   },
   "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:10:17.698Z"
+    "updatedAt": "2026-12-24T09:45:22.426Z"
   },
   "ARM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:10:22.865Z"
+    "updatedAt": "2026-12-24T09:45:27.481Z"
   },
   "QCOM": {
     "text": "likely buoyed by Tigress Financial's 76% upside call and $285 price target lift for next quarter.",
@@ -74,33 +79,33 @@
     "updatedAt": "2026-12-23T21:47:41.758Z"
   },
   "SKHY": {
-    "text": "Investors buoyed by a $10 billion AI and semiconductor fund commitment for 2027.",
+    "text": "$10 billion AI‑fund commitment signals long‑term growth bet, boosting investor confidence amid AI demand surge.",
     "source": "stock",
     "articleIds": [
+      "b7ecea3a-a0d5-38d1-9588-8e72b51a47e2",
+      "4512ac42-d34e-3ee9-b8c9-20ee611c28c3",
       "f518bc61-afd1-38bb-8011-d8d20de5fc1a",
-      "15421970-2d47-356e-b20e-3bde80bf0f98",
-      "590f6bae-d5a8-3f5b-bcdb-2e5462ce35ca",
-      "ae8e39fb-60c7-3a2a-893c-b8a1b2542094"
+      "15421970-2d47-356e-b20e-3bde80bf0f98"
     ],
-    "updatedAt": "2026-12-24T02:10:34.213Z"
+    "updatedAt": "2026-12-24T09:45:38.217Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:10:38.718Z"
+    "updatedAt": "2026-12-24T09:45:42.454Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:10:43.151Z"
+    "updatedAt": "2026-12-24T09:45:46.721Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:10:47.552Z"
+    "updatedAt": "2026-12-24T09:45:50.951Z"
   },
   "ACN": {
     "text": "Earnings hold firm and reaffirmed 2027 revenue guidance amid AI‑driven pricing pressures in managed services.",
@@ -114,83 +119,85 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:10:58.541Z"
+    "updatedAt": "2026-12-24T09:46:01.302Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:03.772Z"
+    "updatedAt": "2026-12-24T09:46:06.271Z"
   },
   "GOOGL": {
-    "text": "Regulators challenge Waymo, prompting concerns over potential penalties, operational disruptions, and regulatory scrutiny in California.",
+    "text": "Owing to Claude Opus 5.6 surpassing Gemini models on DualEntry Accounting benchmark, eroding confidence in Google’s AI leadership.",
     "source": "stock",
     "articleIds": [
+      "88b2e102-2aba-363b-9810-0f2facb1af73",
       "c11fec29-e302-3e1e-91c8-325a296f921f"
     ],
-    "updatedAt": "2026-12-24T02:11:09.563Z"
+    "updatedAt": "2026-12-24T09:46:11.701Z"
   },
   "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:14.635Z"
+    "updatedAt": "2026-12-24T09:46:17.459Z"
   },
   "META": {
-    "text": "Competition review over WhatsApp AI access in India’s 500‑million‑user market likely dampening investor sentiment.",
+    "text": "Insider sold over $1M in shares amid looming Dutch smart glasses sales ban, raising concerns.",
     "source": "stock",
     "articleIds": [
-      "5813f2a5-3b8e-367f-a59c-b97dcb2fa5f5"
+      "b5545458-b4c0-3aa5-ab5f-1681c80f5469",
+      "dce6934d-ac00-38a7-aa41-36d197ed3d1d"
     ],
-    "updatedAt": "2026-12-23T21:48:30.926Z"
+    "updatedAt": "2026-12-24T09:46:22.866Z"
   },
   "HDFCBANK.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:24.646Z"
+    "updatedAt": "2026-12-24T09:46:27.111Z"
   },
   "ICICIBANK.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:29.081Z"
+    "updatedAt": "2026-12-24T09:46:31.421Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:33.474Z"
+    "updatedAt": "2026-12-24T09:46:35.643Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:37.839Z"
+    "updatedAt": "2026-12-24T09:46:39.917Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:42.191Z"
+    "updatedAt": "2026-12-24T09:46:44.164Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:46.546Z"
+    "updatedAt": "2026-12-24T09:46:48.385Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:50.939Z"
+    "updatedAt": "2026-12-24T09:46:52.641Z"
   },
   "ASIANPAINT.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:11:55.351Z"
+    "updatedAt": "2026-12-24T09:46:56.905Z"
   },
   "INDEX": {
     "text": "amid fresh inflation data suggesting cooling pressures, boosting investor confidence in near‑term monetary policy outlook",
@@ -204,6 +211,6 @@
     "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-24T02:12:04.909Z"
+    "updatedAt": "2026-12-24T09:47:06.471Z"
   }
 }
