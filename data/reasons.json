@@ -1,134 +1,127 @@
 {
   "INTC": {
-    "text": "Trump administration’s 10% equity stake and analysts trimming fair‑value targets, raising ownership‑risk concerns.",
+    "text": "AI coding agents spend 30% more time on Intel Xe",
     "source": "stock",
     "articleIds": [
-      "5bb55220-2ed3-3849-9ca5-d6adfbe29d77",
-      "332a9021-dc0a-3b3b-9561-da718f92d086"
+      "d0478061-9d15-32af-9d9b-ece52235639d"
     ],
-    "updatedAt": "2026-12-27T17:14:22.772Z"
+    "updatedAt": "2026-12-27T21:47:22.161Z"
   },
   "AMD": {
-    "text": "Congressional chip export curbs raising doubts on AMD’s $17 billion forecast, pressuring valuation.",
-    "source": "stock",
-    "articleIds": [
-      "ac3bc5e6-1446-3833-bc95-3064e9e8ddba"
-    ],
-    "updatedAt": "2026-12-27T17:14:28.460Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-27T21:47:27.407Z"
   },
   "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:14:33.601Z"
+    "updatedAt": "2026-12-27T21:47:32.210Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:14:38.753Z"
+    "updatedAt": "2026-12-27T21:47:37.430Z"
   },
   "SNDK": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-27T17:14:43.793Z"
+    "text": "record revenue and secured multi‑year AI contracts not yet reflected in market pricing",
+    "source": "stock",
+    "articleIds": [
+      "d8f0f866-9a71-3abe-8a57-9a066bd0d782"
+    ],
+    "updatedAt": "2026-12-27T21:47:42.924Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:14:48.989Z"
+    "updatedAt": "2026-12-27T21:47:47.893Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:14:53.914Z"
+    "updatedAt": "2026-12-27T21:47:52.913Z"
   },
   "SPCX": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:14:59.090Z"
+    "updatedAt": "2026-12-27T21:47:58.494Z"
   },
   "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:04.233Z"
+    "updatedAt": "2026-12-27T21:48:03.682Z"
   },
   "ARM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:09.565Z"
+    "updatedAt": "2026-12-27T21:48:08.858Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:14.736Z"
+    "updatedAt": "2026-12-27T21:48:14.187Z"
   },
   "SKHY": {
-    "text": "Likely amid concerns that Trump’s decision to forgo vetoing the China chip bill jeopardizes SK Hynix’s China fab operations.",
-    "source": "stock",
-    "articleIds": [
-      "42876e0e-3854-3239-a442-94ec92de853e"
-    ],
-    "updatedAt": "2026-12-27T17:15:19.955Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-27T21:48:19.275Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:25.135Z"
+    "updatedAt": "2026-12-27T21:48:24.981Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:29.460Z"
+    "updatedAt": "2026-12-27T21:48:29.285Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:33.745Z"
+    "updatedAt": "2026-12-27T21:48:33.513Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:38.531Z"
+    "updatedAt": "2026-12-27T21:48:38.488Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:43.578Z"
+    "updatedAt": "2026-12-27T21:48:43.606Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:15:48.695Z"
+    "updatedAt": "2026-12-27T21:48:48.761Z"
   },
   "GOOGL": {
-    "text": "Large Anthropic stake boosts confidence in Google’s AI dominance, sparking optimism about future growth prospects.",
-    "source": "stock",
-    "articleIds": [
-      "520c9c79-27c6-3847-bf0f-8c5f878616fb"
-    ],
-    "updatedAt": "2026-12-27T17:15:53.949Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-27T21:48:53.551Z"
   },
   "AMZN": {
-    "text": "Amazon negotiating fair fee with Meta and OpenAI for AI shopping agents, boosting revenue prospects.",
-    "source": "stock",
-    "articleIds": [
-      "f46f1914-4d73-3aa3-8983-5af3a6f644ce"
-    ],
-    "updatedAt": "2026-12-27T17:15:59.678Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-27T21:48:58.732Z"
   },
   "META": {
     "text": "Likely buoyed by Pixelworks’ multiyear TrueCut Motion licensing deal, signaling expanded AR/VR content capabilities.",
@@ -142,60 +135,60 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:09.085Z"
+    "updatedAt": "2026-12-27T21:49:08.327Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:13.416Z"
+    "updatedAt": "2026-12-27T21:49:12.550Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:17.804Z"
+    "updatedAt": "2026-12-27T21:49:16.794Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:22.184Z"
+    "updatedAt": "2026-12-27T21:49:21.077Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:26.509Z"
+    "updatedAt": "2026-12-27T21:49:25.292Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:30.768Z"
+    "updatedAt": "2026-12-27T21:49:29.520Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:35.068Z"
+    "updatedAt": "2026-12-27T21:49:33.736Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:39.374Z"
+    "updatedAt": "2026-12-27T21:49:38.094Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:44.301Z"
+    "updatedAt": "2026-12-27T21:49:42.766Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-27T17:16:48.755Z"
+    "updatedAt": "2026-12-27T21:49:47.165Z"
   }
 }
