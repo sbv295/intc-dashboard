@@ -1,117 +1,117 @@
 {
   "INTC": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-28T01:53:28.263Z"
+    "text": "Trump’s decision to let the AI chip export‑control bill advance without his signature spooked investors.",
+    "source": "stock",
+    "articleIds": [
+      "ba5a3c34-88cd-3b55-b89b-782197642cde",
+      "fa654d6f-b4e9-3518-a278-a0da1ef85a26"
+    ],
+    "updatedAt": "2026-12-28T09:11:39.554Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:53:33.513Z"
+    "updatedAt": "2026-12-28T09:11:44.992Z"
   },
   "NVDA": {
-    "text": "acquisition of Hugging Face for $12.93 billion amid antitrust scrutiny and open‑source AI concerns driving speculation",
-    "source": "stock",
-    "articleIds": [
-      "7efd313a-9d01-3f41-a221-20b142e1d8bc"
-    ],
-    "updatedAt": "2026-12-28T01:53:39.009Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-28T09:11:50.099Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:53:44.372Z"
+    "updatedAt": "2026-12-28T09:11:55.105Z"
   },
   "SNDK": {
-    "text": "record revenue and secured multi‑year AI contracts not yet reflected in market pricing",
+    "text": "Speculation on AI data‑center demand spurred by Trump’s China chip export move and new multi‑year AI contracts.",
     "source": "stock",
     "articleIds": [
+      "6dc0f522-3e50-37ed-9653-392f8c8fb2fe",
       "d8f0f866-9a71-3abe-8a57-9a066bd0d782"
     ],
-    "updatedAt": "2026-12-27T21:47:42.924Z"
+    "updatedAt": "2026-12-28T09:12:00.696Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:53:55.397Z"
+    "updatedAt": "2026-12-28T09:12:05.719Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:00.454Z"
+    "updatedAt": "2026-12-28T09:12:10.849Z"
   },
   "SPCX": {
-    "text": "Musk announces 20 days to completion of Grok 3.6T, boosting confidence for AI progress today.",
-    "source": "stock",
-    "articleIds": [
-      "03411e24-6b30-3755-a762-9a6ae11fac56"
-    ],
-    "updatedAt": "2026-12-28T01:54:06.220Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-28T09:12:16.074Z"
   },
   "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:11.242Z"
+    "updatedAt": "2026-12-28T09:12:21.109Z"
   },
   "ARM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:16.161Z"
+    "updatedAt": "2026-12-28T09:12:26.182Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:21.021Z"
+    "updatedAt": "2026-12-28T09:12:31.049Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:25.875Z"
+    "updatedAt": "2026-12-28T09:12:36.361Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:30.812Z"
+    "updatedAt": "2026-12-28T09:12:41.209Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:35.163Z"
+    "updatedAt": "2026-12-28T09:12:45.528Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:39.480Z"
+    "updatedAt": "2026-12-28T09:12:49.811Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:44.492Z"
+    "updatedAt": "2026-12-28T09:12:54.708Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:49.628Z"
+    "updatedAt": "2026-12-28T09:12:59.789Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:54:54.833Z"
+    "updatedAt": "2026-12-28T09:13:04.780Z"
   },
   "GOOGL": {
     "text": "Amid rollout of Gemini safeguards addressing AI encryption concerns, boosting investor confidence.",
@@ -125,72 +125,72 @@
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:05.605Z"
+    "updatedAt": "2026-12-28T09:13:15.071Z"
   },
   "META": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:10.723Z"
+    "updatedAt": "2026-12-28T09:13:20.096Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:15.078Z"
+    "updatedAt": "2026-12-28T09:13:24.396Z"
   },
   "ICICIBANK.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:19.383Z"
+    "updatedAt": "2026-12-28T09:13:28.649Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:23.637Z"
+    "updatedAt": "2026-12-28T09:13:32.891Z"
   },
   "AARTIIND.NS": {
-    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:27.900Z"
+    "updatedAt": "2026-12-28T09:13:37.162Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:32.164Z"
+    "updatedAt": "2026-12-28T09:13:41.425Z"
   },
   "INFY.NS": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:36.436Z"
+    "updatedAt": "2026-12-28T09:13:45.689Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:40.908Z"
+    "updatedAt": "2026-12-28T09:13:49.935Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:45.185Z"
+    "updatedAt": "2026-12-28T09:13:54.203Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad rally across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:50.014Z"
+    "updatedAt": "2026-12-28T09:13:58.967Z"
   },
   "INDEX_IN": {
-    "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
+    "text": "No single dominant catalyst — a broad rally across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-28T01:55:54.383Z"
+    "updatedAt": "2026-12-28T09:14:03.415Z"
   }
 }
