@@ -3,196 +3,195 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:37:45.204Z"
+    "updatedAt": "2026-12-31T03:19:49.280Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:37:50.415Z"
+    "updatedAt": "2026-12-31T03:19:54.421Z"
   },
   "NVDA": {
-    "text": "ARK’s decision to halve its Nvidia holding, shifting focus toward a larger TSMC stake significantly.",
+    "text": "Amid anticipation of Jensen Huang’s congressional AI testimony, investors worry about potential regulatory constraints on Nvidia’s AI business.",
     "source": "stock",
     "articleIds": [
-      "061b1f75-528e-33c2-a7cc-68c9c00d4a21"
+      "9bed433c-c5fe-323e-9d30-6fcccfa9d68a"
     ],
-    "updatedAt": "2026-12-30T22:37:56.093Z"
+    "updatedAt": "2026-12-31T03:20:00.050Z"
   },
   "TSM": {
-    "text": "Likely pressured by the new China export bill restricting advanced chip shipments to the Chinese market.",
-    "source": "stock",
-    "articleIds": [
-      "69eb5705-4da3-3c74-9830-6ea511e53ff3"
-    ],
-    "updatedAt": "2026-12-30T22:38:01.502Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-31T03:20:05.459Z"
   },
   "SNDK": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:06.575Z"
+    "updatedAt": "2026-12-31T03:20:10.473Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:11.677Z"
+    "updatedAt": "2026-12-31T03:20:15.651Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:16.908Z"
+    "updatedAt": "2026-12-31T03:20:20.918Z"
   },
   "SPCX": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:22.000Z"
+    "updatedAt": "2026-12-31T03:20:25.962Z"
   },
   "MRVL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:27.241Z"
+    "updatedAt": "2026-12-31T03:20:31.036Z"
   },
   "ARM": {
-    "text": "AI chip trade unwinding, weak smartphone royalties, and short‑seller claims about SoftBank’s revenue role impacting.",
-    "source": "stock",
-    "articleIds": [
-      "53fcf3bb-b331-337f-ad80-1fe0b9a9bed1"
-    ],
-    "updatedAt": "2026-12-30T22:38:32.749Z"
-  },
-  "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:37.720Z"
+    "updatedAt": "2026-12-31T03:20:35.864Z"
+  },
+  "QCOM": {
+    "text": "Raising prices to offset rising input costs, including memory, amid higher manufacturing expenses and supply constraints.",
+    "source": "stock",
+    "articleIds": [
+      "831274cb-fabd-3dfe-80c5-b3c53be27f9d"
+    ],
+    "updatedAt": "2026-12-31T03:20:41.090Z"
   },
   "SKHY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:43.107Z"
+    "updatedAt": "2026-12-31T03:20:46.005Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:48.079Z"
+    "updatedAt": "2026-12-31T03:20:50.378Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:52.352Z"
+    "updatedAt": "2026-12-31T03:20:54.666Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:38:56.600Z"
+    "updatedAt": "2026-12-31T03:20:58.885Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:01.787Z"
+    "updatedAt": "2026-12-31T03:21:04.261Z"
   },
   "AAPL": {
+    "text": "Facing a 30% Samsung memory price hike, raising component costs and increasing iPhone upgrade prices.",
+    "source": "stock",
+    "articleIds": [
+      "7b926acd-6e4d-3010-a4ac-de7aa56bf1b1",
+      "65940a62-a868-3d0f-bafc-ad7cea781ff2"
+    ],
+    "updatedAt": "2026-12-31T03:21:09.679Z"
+  },
+  "MSFT": {
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2026-12-31T03:21:14.720Z"
+  },
+  "GOOGL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:06.660Z"
-  },
-  "MSFT": {
-    "text": "Potential acquisition of CoreWeave could refinance billions of debt, strengthening Applied Digital’s lease commitments.",
-    "source": "stock",
-    "articleIds": [
-      "4c5dc9b1-304d-3343-8991-74ac4bb58cee"
-    ],
-    "updatedAt": "2026-12-30T22:39:11.912Z"
-  },
-  "GOOGL": {
-    "text": "Likely impacted by a recent security breach exposing employee credentials, raising concerns over data protection.",
-    "source": "stock",
-    "articleIds": [
-      "98288139-fc4c-33c7-a6fb-cbc9ef2247a1"
-    ],
-    "updatedAt": "2026-12-30T22:39:16.901Z"
+    "updatedAt": "2026-12-31T03:21:18.971Z"
   },
   "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:21.923Z"
+    "updatedAt": "2026-12-31T03:21:24.000Z"
   },
   "META": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:26.985Z"
+    "text": "Likely impacted by losing bid to block California’s new social media law, raising regulatory uncertainty.",
+    "source": "stock",
+    "articleIds": [
+      "ea0b8ae6-9533-38c0-8033-6994772b7ad9"
+    ],
+    "updatedAt": "2026-12-31T03:21:29.284Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:31.225Z"
+    "updatedAt": "2026-12-31T03:21:33.571Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:35.508Z"
+    "updatedAt": "2026-12-31T03:21:37.808Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:39.746Z"
+    "updatedAt": "2026-12-31T03:21:42.076Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:44.066Z"
+    "updatedAt": "2026-12-31T03:21:46.317Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:48.294Z"
+    "updatedAt": "2026-12-31T03:21:50.616Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:52.539Z"
+    "updatedAt": "2026-12-31T03:21:54.855Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:39:56.766Z"
+    "updatedAt": "2026-12-31T03:21:59.096Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:40:00.977Z"
+    "updatedAt": "2026-12-31T03:22:03.324Z"
   },
   "INDEX": {
     "text": "No single dominant catalyst — a broad pullback across the broad US market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:40:05.900Z"
+    "updatedAt": "2026-12-31T03:22:08.217Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-30T22:40:10.302Z"
+    "updatedAt": "2026-12-31T03:22:12.557Z"
   }
 }
