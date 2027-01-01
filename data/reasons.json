@@ -3,195 +3,200 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:23:18.720Z"
+    "updatedAt": "2027-01-01T01:06:12.990Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:23:23.903Z"
+    "updatedAt": "2027-01-01T01:06:18.172Z"
   },
   "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:23:29.017Z"
+    "updatedAt": "2027-01-01T01:06:23.841Z"
   },
   "TSM": {
-    "text": "Following a strong recent gain, Montaka Global Investments exited its position in TSMC.",
-    "source": "stock",
-    "articleIds": [
-      "e92142be-bfb3-3ac2-8078-02bc2f6ed5e1"
-    ],
-    "updatedAt": "2026-12-31T19:23:37.573Z"
+    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2027-01-01T01:06:29.090Z"
   },
   "SNDK": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:23:42.873Z"
+    "updatedAt": "2027-01-01T01:06:34.861Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:23:48.213Z"
+    "updatedAt": "2027-01-01T01:06:40.260Z"
   },
   "AVGO": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-31T19:23:53.206Z"
+    "text": "Severe TSMC capacity constraints causing two‑year AI chip delivery delays, dampening demand outlook for Broadcom.",
+    "source": "stock",
+    "articleIds": [
+      "00111f4f-4aa6-351f-9aa7-9992d5c19fc2"
+    ],
+    "updatedAt": "2027-01-01T01:06:45.942Z"
   },
   "SPCX": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:23:58.226Z"
+    "updatedAt": "2027-01-01T01:06:51.356Z"
   },
   "MRVL": {
+    "text": "Likely due to two‑year wait times for AI data‑center chips from TSMC, straining Marvell’s supply chain.",
+    "source": "stock",
+    "articleIds": [
+      "00111f4f-4aa6-351f-9aa7-9992d5c19fc2",
+      "6b23bc79-157d-3961-b7b8-83bee0aa0d8c"
+    ],
+    "updatedAt": "2027-01-01T01:06:56.843Z"
+  },
+  "ARM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:03.494Z"
-  },
-  "ARM": {
-    "text": "AI chip trade unwinding, weak smartphone royalties, and short‑seller claims about SoftBank’s revenue role.",
-    "source": "stock",
-    "articleIds": [
-      "53fcf3bb-b331-337f-ad80-1fe0b9a9bed1"
-    ],
-    "updatedAt": "2026-12-31T11:51:11.673Z"
+    "updatedAt": "2027-01-01T01:07:02.132Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:14.606Z"
+    "updatedAt": "2027-01-01T01:07:07.320Z"
   },
   "SKHY": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:19.898Z"
+    "text": "Bank of America cut target to $225 from $268, likely dampening optimism in market sentiment.",
+    "source": "stock",
+    "articleIds": [
+      "14c152fe-c952-3d04-bf10-879692482661"
+    ],
+    "updatedAt": "2027-01-01T01:07:12.952Z"
   },
   "MBLY": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
+    "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:24.225Z"
+    "updatedAt": "2027-01-01T01:07:17.346Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:28.589Z"
+    "updatedAt": "2027-01-01T01:07:21.694Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:32.885Z"
+    "updatedAt": "2027-01-01T01:07:26.115Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:38.178Z"
+    "updatedAt": "2027-01-01T01:07:31.623Z"
   },
   "AAPL": {
-    "text": "Paying Samsung roughly 30% more for mobile DRAM, raising cost concerns amid expectations of cheaper Chinese memory.",
+    "text": "Surging memory procurement costs and a record $14.5 billion inventory buildup weigh on margins this quarter.",
     "source": "stock",
     "articleIds": [
-      "a251bed6-4f63-32e8-b851-78c1634ec5d8"
+      "d022e40d-4d58-3c93-b242-4797127ae64c",
+      "6f2cdd9a-e9c2-32e1-8eaf-4e9efcf3da7e"
     ],
-    "updatedAt": "2026-12-31T19:24:43.652Z"
+    "updatedAt": "2027-01-01T01:07:37.460Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:48.749Z"
+    "updatedAt": "2027-01-01T01:07:42.819Z"
   },
   "GOOGL": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:53.471Z"
+    "text": "Elon Musk claims SpaceX’s Grok 4.8 outperforms Gemini, yet needs $3.6 T, sparking AI rivalry concerns.",
+    "source": "stock",
+    "articleIds": [
+      "e14d66cb-cc7b-35e0-93b7-28f99bd1bbd3"
+    ],
+    "updatedAt": "2027-01-01T01:07:48.310Z"
   },
   "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:24:58.442Z"
+    "updatedAt": "2027-01-01T01:07:53.401Z"
   },
   "META": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:03.554Z"
+    "text": "Apology over AI chief’s claim AI will outpace humans in business, amid upcoming Zuckerberg congressional testimony.",
+    "source": "stock",
+    "articleIds": [
+      "582a98fb-fd6f-324b-b734-2ac7ba375b6a"
+    ],
+    "updatedAt": "2027-01-01T01:07:58.887Z"
   },
   "HDFCBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:07.959Z"
+    "updatedAt": "2027-01-01T01:08:03.302Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:12.291Z"
+    "updatedAt": "2027-01-01T01:08:07.692Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:16.599Z"
+    "updatedAt": "2027-01-01T01:08:12.095Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:20.949Z"
+    "updatedAt": "2027-01-01T01:08:16.481Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:25.216Z"
+    "updatedAt": "2027-01-01T01:08:20.872Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:29.574Z"
+    "updatedAt": "2027-01-01T01:08:25.250Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:33.952Z"
+    "updatedAt": "2027-01-01T01:08:29.626Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:38.273Z"
+    "updatedAt": "2027-01-01T01:08:34.010Z"
   },
   "INDEX": {
-    "text": "amid a sharp oil price surge weighing on investor sentiment",
-    "source": "macro",
-    "articleIds": [
-      "208d85df-3592-3942-977f-3d507c2e3fb6",
-      "6aa4d4ef-96bc-36bc-abc2-51c3f076ccf9"
-    ],
-    "updatedAt": "2026-12-31T19:25:43.374Z"
+    "text": "No single dominant catalyst — a broad pullback across the broad US market.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2027-01-01T01:08:38.917Z"
   },
   "INDEX_IN": {
     "text": "No single dominant catalyst — a broad rally across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2026-12-31T19:25:47.785Z"
+    "updatedAt": "2027-01-01T01:08:43.402Z"
   }
 }
