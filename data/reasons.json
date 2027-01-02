@@ -3,51 +3,49 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:07:33.367Z"
+    "updatedAt": "2027-01-02T04:29:45.556Z"
   },
   "AMD": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:07:38.664Z"
+    "updatedAt": "2027-01-02T04:29:50.771Z"
   },
   "NVDA": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:07:43.921Z"
+    "updatedAt": "2027-01-02T04:29:56.005Z"
   },
   "TSM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:07:49.052Z"
+    "updatedAt": "2027-01-02T04:30:00.897Z"
   },
   "SNDK": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:07:54.487Z"
+    "updatedAt": "2027-01-02T04:30:05.993Z"
   },
   "MU": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:00.294Z"
+    "updatedAt": "2027-01-02T04:30:10.935Z"
   },
   "AVGO": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:05.477Z"
+    "updatedAt": "2027-01-02T04:30:15.922Z"
   },
   "SPCX": {
-    "text": "Proposed $24 billion Texas data‑center campus, potentially powered by up to 4.3 GW of Bloom fuel cells, fuels optimism.",
-    "source": "stock",
-    "articleIds": [
-      "0a7eaa3a-2daf-3b18-baf9-9537c3ef5510"
-    ],
-    "updatedAt": "2027-01-01T23:08:10.850Z"
+    "text": "No company-specific news — tracking a broader market/sector rally.",
+    "source": "macro-generic",
+    "articleIds": [],
+    "updatedAt": "2027-01-02T04:30:21.087Z"
   },
   "MRVL": {
     "text": "Likely due to two‑year wait times for AI accelerators from TSMC, straining Marvell’s data‑center supply chain.",
@@ -61,69 +59,72 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:21.366Z"
+    "updatedAt": "2027-01-02T04:30:30.778Z"
   },
   "QCOM": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:26.515Z"
+    "updatedAt": "2027-01-02T04:30:35.848Z"
   },
   "SKHY": {
-    "text": "No company-specific news — tracking a broader market/sector pullback.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:31.887Z"
+    "text": "likely due to analyst price target cuts and fair‑value downgrades amid uncertainty over memory pricing.",
+    "source": "stock",
+    "articleIds": [
+      "7e81437d-4c28-3ee4-ac49-0d38928c45d3"
+    ],
+    "updatedAt": "2027-01-02T04:30:41.242Z"
   },
   "MBLY": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:36.544Z"
+    "updatedAt": "2027-01-02T04:30:45.642Z"
   },
   "005930.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:40.887Z"
+    "updatedAt": "2027-01-02T04:30:49.883Z"
   },
   "000660.KS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:45.215Z"
+    "updatedAt": "2027-01-02T04:30:54.107Z"
   },
   "ACN": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:50.554Z"
+    "updatedAt": "2027-01-02T04:30:58.992Z"
   },
   "AAPL": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:08:55.676Z"
+    "updatedAt": "2027-01-02T04:31:03.974Z"
   },
   "MSFT": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:00.895Z"
+    "updatedAt": "2027-01-02T04:31:09.159Z"
   },
   "GOOGL": {
     "text": "likely amid a $1 billion FTC settlement over alleged AI consent violations involving children under 13.",
     "source": "stock",
     "articleIds": [
+      "76325202-d12d-30e4-8a42-d6888b8fa5f4",
       "23a23b4c-11da-3b27-86f8-2e7846be06d5"
     ],
-    "updatedAt": "2027-01-01T23:09:06.232Z"
+    "updatedAt": "2027-01-02T04:31:14.447Z"
   },
   "AMZN": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:11.334Z"
+    "updatedAt": "2027-01-02T04:31:19.625Z"
   },
   "META": {
     "text": "California lawsuit alleging Meta profited from billions of scam ads, raising legal and reputational concerns.",
@@ -137,60 +138,63 @@
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:21.327Z"
+    "updatedAt": "2027-01-02T04:31:28.897Z"
   },
   "ICICIBANK.NS": {
     "text": "No company-specific news — tracking a broader market/sector rally.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:25.658Z"
+    "updatedAt": "2027-01-02T04:31:33.103Z"
   },
   "DEEPAKFERT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:30.046Z"
+    "updatedAt": "2027-01-02T04:31:37.313Z"
   },
   "AARTIIND.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:34.396Z"
+    "updatedAt": "2027-01-02T04:31:41.526Z"
   },
   "TCS.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:38.785Z"
+    "updatedAt": "2027-01-02T04:31:45.737Z"
   },
   "INFY.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:43.132Z"
+    "updatedAt": "2027-01-02T04:31:49.964Z"
   },
   "RELIANCE.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:47.480Z"
+    "updatedAt": "2027-01-02T04:31:54.198Z"
   },
   "ASIANPAINT.NS": {
     "text": "No company-specific news — tracking a broader market/sector pullback.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:51.859Z"
+    "updatedAt": "2027-01-02T04:31:58.416Z"
   },
   "INDEX": {
-    "text": "No single dominant catalyst — a broad pullback across the broad US market.",
-    "source": "macro-generic",
-    "articleIds": [],
-    "updatedAt": "2027-01-01T23:09:57.223Z"
+    "text": "amid a sharp oil price surge, heightening inflation worries and prompting investor caution across sectors",
+    "source": "macro",
+    "articleIds": [
+      "208d85df-3592-3942-977f-3d507c2e3fb6",
+      "6aa4d4ef-96bc-36bc-abc2-51c3f076ccf9"
+    ],
+    "updatedAt": "2027-01-02T04:32:03.789Z"
   },
   "INDEX_IN": {
-    "text": "No single dominant catalyst — a broad rally across the broad Indian market.",
+    "text": "No single dominant catalyst — a broad pullback across the broad Indian market.",
     "source": "macro-generic",
     "articleIds": [],
-    "updatedAt": "2027-01-01T23:10:01.713Z"
+    "updatedAt": "2027-01-02T04:32:08.145Z"
   }
 }
